@@ -1,0 +1,143 @@
+{
+  "Menu": {
+    "Toast": {
+      "ProfileLoadWarning": "{0} profile(s) could not be loaded by this version of Fret Legends. They are kept and will be retried after an update, or can be removed from the profile list."
+    },
+    "Dialog": {
+      "AntiPiracy": {
+        "Description": "<b>Fret Legends is a fan-made game built on YARG</b> (Yet Another Rhythm Game), which is free and open source. This is YARG's statement:\n\n<b>YARG stands firmly against all forms of piracy.</b> We neither support nor endorse piracy, as it is a violation of copyright law with serious legal consequences. Our platform's importable content—designed for creators to share their work and for educational purposes—does not justify or excuse piracy.\n\nYARG itself <b>does not</b> use any ripped/pirated assets or music and never will. By using YARG, users agree not to promote or endorse piracy in any way through our platform. Upholding these principles ensures a community that respects copyright, creativity, and legal standards.\n\nYARG stands for \"Yet Another Rhythm Game\" and NOT for pirates.",
+        "Title": "Built on YARG"
+      },
+      "ReplayMenu": {
+        "ReplayLoadError": {
+          "MetadataOnly": "The replay for this song cannot be played with this version of Fret Legends"
+        }
+      },
+      "FlashingLights": {
+        "Description": "<b>Fret Legends contains flashing lights and patterns that may trigger seizures,</b> even in people with no history of epilepsy. If you feel dizzy, disoriented, or notice changes in your vision or muscle twitching, stop playing immediately and seek medical advice.\n\nReduce Flashing Lights tones down flashing in venues, but does not remove all of it. You can change this at any time in the Graphics settings."
+      }
+    },
+    "ProfileList": {
+      "UnloadedEntry": "{0} <alpha=#66>— could not be loaded by this version of Fret Legends",
+      "Tooltip": {
+        "Profiles": {
+          "Settings": {
+            "Controllers": {
+              "Text": "A controller is any device that provides button and/or axis inputs to <i>Fret Legends</i>. Use controllers to play most game modes (excluding Vocals and Harmonies) and to navigate menus. If your primary controller does not provide every input you need for gameplay and menu navigation, you can set up multiple controllers with additional and/or redundant bindings."
+            },
+            "Microphones": {
+              "Text": "A microphone is any device that provides an audio signal to <i>Fret Legends</i>. Use microphones to play Vocals and Harmonies. To navigate menus as a vocalist, set up a controller."
+            }
+          }
+        },
+        "Bindings": {
+          "Header": {
+            "Export": {
+              "Text": "Export this binding set as a file that you can transfer to other <i>Fret Legends</i> setups.\n\nNot applicable to built-in binding sets."
+            }
+          }
+        }
+      }
+    },
+    "Main": {
+      "MessageOfTheDay": "<align=center><size=32><b>Welcome to Fret Legends!</b></size></align>\n\nA fan-made rhythm game built on YARG.\n\nThis is an early build. Coming up: the garage gig with a live band and crowd, the band creator, and a chart editor built into the game.\n\nPick <b>Quickplay</b> to play, or <b>Settings</b> to choose your songs folder."
+    },
+    "Bar": {
+      "Left": "Left",
+      "Right": "Right",
+      "StartMenu": "Go Menu",
+      "QuickMenu": "Quick Menu"
+    }
+  },
+  "Settings": {
+    "Setting": {
+      "DiscordRichPresence": {
+        "Description": "Choose how Fret Legends shows on your activity status on Discord."
+      },
+      "FpsCap": {
+        "Description": "The framerate cap. <color=white>YOU DO NOT NEED TO PLAY Fret Legends ON 1000FPS.</color> VSync recommended."
+      },
+      "BackgroundFpsCap": {
+        "Description": "Caps the framerate while Fret Legends is unfocused (tabbed out) to lower CPU/GPU usage, then restores it when focus returns. Set to 0 to disable."
+      },
+      "DMXUniverseChannel": {
+        "Description": "This is the universe that Fret Legends will send the sACN packet to. Default is \"1\". Maximum is \"65535\"."
+      },
+      "DMXDimmerValues": {
+        "Description": "These are the respective values that the Master Dimmer channels will be set to when Fret Legends starts."
+      },
+      "FLVisualStyle": {
+        "Name": "Visual Style",
+        "Description": "Retro 2005 draws the club and band at low resolution with a hand-painted, mid-2000s look. The note highway and menus stay sharp. Normal is the modern look.",
+        "Dropdown": {
+          "Retro2005": "Retro 2005",
+          "Normal": "Normal"
+        }
+      },
+      "FLVenue": {
+        "Name": "Venue",
+        "Description": "Where the band plays with the Retro 2005 look. Venues open as the campaign reaches them (all with Unlock Everything); a locked choice plays in The Marrow. Random picks one of the open venues for each song.",
+        "Dropdown": {
+          "Marrow": "The Marrow",
+          "ColdStorage": "Cold Storage",
+          "Ossuary": "The Ossuary",
+          "GravewaterArena": "Gravewater Arena",
+          "Random": "Random",
+          "VoltCellar": "Volt Cellar (old club)"
+        }
+      },
+      "FLRetro4x3": {
+        "Name": "Retro: 4:3 Picture",
+        "Description": "Shows the club in an old 4:3 TV shape, with bars at the sides."
+      },
+      "FLRetroDither": {
+        "Name": "Retro: Color Dithering",
+        "Description": "Adds the light dot pattern old consoles used to fake extra colors."
+      },
+      "FLRetroCrt": {
+        "Name": "Retro: CRT Filter",
+        "Description": "Soft scanlines and a slightly rounded, darker-edged picture, like an old TV."
+      },
+      "FLVertexSnap": {
+        "Name": "Gritty: Vertex Snapping",
+        "Description": "Corners of the 3D scene snap to a coarse pixel grid, so models wobble slightly like an old console. Never affects notes, the highway or menus."
+      },
+      "FLTextureWarp": {
+        "Name": "Gritty: Texture Warping",
+        "Description": "Textures on the 3D scene bend slightly as the camera moves, like an old console. Never affects notes, the highway or menus."
+      },
+      "FLGrain": {
+        "Name": "Gritty: Film Grain",
+        "Description": "A light moving grain over the 3D bar menu."
+      },
+      "FLMenuStyle": {
+        "Name": "Main Menu",
+        "Description": "3D Bar: the main menu is a bar after closing time; point at the stage or the old computer. Plain: the simple list menu. Takes effect the next time you return to the main menu.",
+        "Dropdown": {
+          "Bar3D": "3D Bar",
+          "Plain2D": "Plain"
+        }
+      },
+      "FLBarInstantCuts": {
+        "Name": "Bar Menu: Instant Camera Cuts",
+        "Description": "The bar menu's camera cuts straight to each spot instead of gliding there."
+      },
+      "FLBarReducedMotion": {
+        "Name": "Bar Menu: Reduced Motion",
+        "Description": "No camera sway or mouse parallax in the bar menu, and the camera cuts instead of gliding."
+      },
+      "FLBarLargeText": {
+        "Name": "Bar Menu: Larger Text",
+        "Description": "Bigger labels, panels and hints in the bar menu."
+      },
+      "FLUnlockEverything": {
+        "Name": "Unlock Everything",
+        "Description": "Opens every unlock, venue and quick play song right away. Your campaign progress is kept as it is and comes back when you turn this off."
+      }
+    },
+    "Header": {
+      "FLLook": "Look",
+      "FLCampaign": "Campaign"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "_help": "Story scenes. at = gig id, when = before (shown the first time the gig starts), after (shown when the gig is cleared) lost (a battle gig lost on songs, shown once) or chosen (right after a story choice made at that gig is answered); choice + option = only for that story answer. kind = text, machine (answering machine), flyer or letter. Keep a scene short enough to read in under 30 seconds; any button skips it.",
+  "scenes": [
+    {
+      "id": "marrow_1_before", "at": "marrow_1", "when": "before", "kind": "text", "title": "The Marrow",
+      "lines": [
+        { "text": "Wet floor. One amp that works if you hit it. A sign that buzzes MARROW in a red nobody chose." },
+        { "text": "You came in with your cousin's guitar. He hasn't asked for it back. Yet." },
+        { "who": "Dutch", "text": "Open mic's at nine. Four songs. Hired guys on bass and drums. Don't break my stage." }
+      ]
+    },
+    {
+      "id": "marrow_1_after", "at": "marrow_1", "when": "after", "kind": "machine", "title": "1 new message",
+      "lines": [
+        { "who": "Dee", "text": "Hey. Dee. I fix the amps at Vinyl Bones. I was in the back Tuesday." },
+        { "who": "Dee", "text": "Your hired bass guy plays like he's on the clock. Because he is." },
+        { "who": "Dee", "text": "Get one more gig at the Marrow and I'll come watch. If it's good, I'll bring my own bass." }
+      ]
+    },
+    {
+      "id": "marrow_2_before", "at": "marrow_2", "when": "before", "kind": "flyer", "title": "Nobody Tuesday",
+      "lines": [
+        { "text": "THE MARROW - TUESDAY - $3 AT THE DOOR" },
+        { "text": "The kid from open mic. Plus whoever shows up." },
+        { "text": "(Dutch photocopied it crooked. On purpose, he says.)" }
+      ]
+    },
+    {
+      "id": "marrow_2_after", "at": "marrow_2", "when": "after", "kind": "text", "title": "Dee Moss joins on bass",
+      "lines": [
+        { "text": "Dee fixes other people's amps all day. Tonight she wanted one night where somebody else carried the gear." },
+        { "who": "Dee", "text": "I'm in. Two rules. I keep my own tone knob, and we never play a wedding." },
+        { "who": "Dutch", "text": "Now find a drummer who doesn't charge by the hour." }
+      ]
+    },
+    {
+      "id": "marrow_3_before", "at": "marrow_3", "when": "before", "kind": "letter", "title": "Taped to the drum riser",
+      "lines": [
+        { "text": "Your drummer is renting." },
+        { "text": "I've swept this floor for two years and I know every one of your songs. I play them on the bar with chopsticks." },
+        { "text": "Watch me tonight. Third song. - P. Okafor (the guy with the broom)" }
+      ]
+    },
+    {
+      "id": "marrow_3_after", "at": "marrow_3", "when": "after", "kind": "text", "title": "Pike Okafor joins on drums",
+      "lines": [
+        { "text": "Dutch never let Pike near the stage. Tonight the hired drummer ran late and nobody stopped him." },
+        { "who": "Pike", "text": "Two years of sweeping up after other bands. I want to make the mess for once." },
+        { "who": "Dutch", "text": "Fine. He still sweeps on Mondays." }
+      ]
+    },
+    {
+      "id": "marrow_4_before", "at": "marrow_4", "when": "before", "kind": "flyer", "title": "Friday headliner",
+      "lines": [
+        { "text": "FRIDAY - THE MARROW - HEADLINER" },
+        { "text": "Five songs. Bring a friend. Bring two." },
+        { "text": "Stapled over the corner: GRAVE TAX - COLD STORAGE - SAME NIGHT. REAL BANDS ONLY." }
+      ]
+    },
+    {
+      "id": "marrow_4_after", "at": "marrow_4", "when": "after", "kind": "text", "title": "Last call",
+      "lines": [
+        { "who": "Dutch", "text": "Packed. Haven't seen that since the roof leaked in '94 and people came to watch." },
+        { "who": "Dutch", "text": "The bank man was in today. The Marrow's got a year. Maybe less." },
+        { "who": "Dutch", "text": "So go play bigger rooms. Cold Storage first. Bring the name back here before they lock the door." }
+      ]
+    },
+    {
+      "id": "cold_1_before", "at": "cold_1", "when": "before", "kind": "text", "title": "Cold Storage",
+      "lines": [
+        { "text": "An old meat locker by the rail yard. Hooks still on the ceiling. Your breath shows on stage." },
+        { "text": "GRAVE TAX is spray-painted over the door, still wet. They played here last night. Sold out." },
+        { "who": "Dee", "text": "Hired singer's here. He's reading the words off his hand." }
+      ]
+    },
+    {
+      "id": "cold_1_after", "at": "cold_1", "when": "after", "kind": "machine", "title": "2 new messages",
+      "lines": [
+        { "who": "Wren", "text": "It's Wren Calloway. I sang in my dad's church until they asked me to sing less. I don't know how." },
+        { "who": "Nola", "text": "Nola. I sing under the 9th Street bridge for bus money. Saw your set through the loading door." },
+        { "who": "Nola", "text": "Your singer's on the clock too. Let one of us try." }
+      ]
+    },
+    {
+      "id": "cold_2_before_wren", "at": "cold_2", "when": "before", "choice": "singer", "option": "wren", "kind": "letter", "title": "Wren's set list, folded twice",
+      "lines": [
+        { "text": "Every song circled. Notes in the margins: breathe here, louder here, LOUDER here." },
+        { "text": "At the bottom: 'If I freeze, keep playing. I'll catch up. I always do.'" }
+      ]
+    },
+    {
+      "id": "cold_2_before_nola", "at": "cold_2", "when": "before", "choice": "singer", "option": "nola", "kind": "text", "title": "Basement Kids",
+      "lines": [
+        { "text": "Nola shows up with no mic stand. She's never had one. She sings holding a broom handle taped to the mic." },
+        { "who": "Nola", "text": "Roof over my head and a crowd that paid. Weird." },
+        { "who": "Pike", "text": "That's my broom." }
+      ]
+    },
+    {
+      "id": "cold_2_after_wren", "at": "cold_2", "when": "after", "choice": "singer", "option": "wren", "kind": "text", "title": "Wren Calloway joins on vocals",
+      "lines": [
+        { "text": "Wren didn't freeze. She hit the last note so hard the hooks on the ceiling rang." },
+        { "who": "Wren", "text": "Nobody told me to bring it down. Not once." },
+        { "who": "Dee", "text": "Welcome to the band. Bring it up." }
+      ]
+    },
+    {
+      "id": "cold_2_after_nola", "at": "cold_2", "when": "after", "choice": "singer", "option": "nola", "kind": "text", "title": "Nola Briggs joins on vocals",
+      "lines": [
+        { "text": "Nola counted the door money twice, then handed it all to Dee for gas." },
+        { "who": "Nola", "text": "Under the bridge I sing to people walking away. Tonight they walked toward me." },
+        { "who": "Dee", "text": "Keep the broom." }
+      ]
+    },
+    {
+      "id": "cold_3_before", "at": "cold_3", "when": "before", "kind": "text", "title": "Power's out",
+      "lines": [
+        { "text": "Half the block went dark at eight. Cold Storage runs on a generator older than Dutch." },
+        { "who": "Pike", "text": "Amps get the power. Lights don't." },
+        { "text": "Two hundred phones come up in the dark. It's enough." }
+      ]
+    },
+    {
+      "id": "cold_3_after", "at": "cold_3", "when": "after", "kind": "flyer", "title": "Battle of the bands",
+      "lines": [
+        { "text": "COLD STORAGE - SATURDAY" },
+        { "text": "GRAVE TAX vs. WHOEVER YOU ARE" },
+        { "text": "They play a song. You answer it. Five rounds. Winner keeps the door money. Loser loads out in the cold." }
+      ]
+    },
+    {
+      "id": "cold_4_before", "at": "cold_4", "when": "before", "kind": "text", "title": "Battle with Grave Tax",
+      "lines": [
+        { "text": "Grave Tax plays every song first. Their singer points at you when they finish." },
+        { "who": "Dutch", "text": "Beat their stars on three of the five songs. A tie is yours. Don't look at them, look at the frets." }
+      ]
+    },
+    {
+      "id": "cold_4_lost", "at": "cold_4", "when": "lost", "kind": "text", "title": "Grave Tax takes the night",
+      "lines": [
+        { "text": "They didn't even wait for the count. Their guitarist was loading out before your last chord rang off." },
+        { "who": "Dee", "text": "They were better tonight. Tonight." },
+        { "text": "Play the battle again: win three songs." }
+      ]
+    },
+    {
+      "id": "cold_4_after", "at": "cold_4", "when": "after", "kind": "letter", "title": "Left on your amp",
+      "lines": [
+        { "text": "Their guitarist left his coffin-shaped guitar on your amp with a note: 'Keep it warm. We'll take it back at The Ossuary.'" },
+        { "text": "Under it, a black business card: VANCE. BLACK LEDGER RECORDS. 'Good fight. Call me before you get famous on your own.'" }
+      ]
+    },
+    {
+      "id": "ossuary_1_before", "at": "ossuary_1", "when": "before", "kind": "text", "title": "The Ossuary",
+      "lines": [
+        { "text": "An old opera house with bones in the walls. Skulls over the box seats, a chandelier made of ribs." },
+        { "text": "Your name is on the playbill. Small, under GRAVE TAX." },
+        { "who": "Dee", "text": "Opening act. We play while people find their seats." },
+        { "who": "Pike", "text": "Then we play loud enough that they don't sit." }
+      ]
+    },
+    {
+      "id": "ossuary_1_after", "at": "ossuary_1", "when": "after", "kind": "text", "title": "At the stage door",
+      "lines": [
+        { "text": "Grave Tax's guitarist came for his coffin guitar. He turned it over, looked at the new scratches, and handed it back." },
+        { "text": "'Keep it. You earned those.'" },
+        { "text": "Somebody in the royal box left before Grave Tax played. Black suit. Folder under his arm." }
+      ]
+    },
+    {
+      "id": "ossuary_2_before", "at": "ossuary_2", "when": "before", "kind": "machine", "title": "1 new message",
+      "lines": [
+        { "who": "Dutch", "text": "It's Dutch. The bank put a date on the door. The Marrow's last night is after your arena show, if you get one." },
+        { "who": "Dutch", "text": "Don't come back to save it. Come back to play it." }
+      ]
+    },
+    {
+      "id": "ossuary_2_after_wren", "at": "ossuary_2", "when": "after", "choice": "singer", "option": "wren", "kind": "text", "title": "The quiet set",
+      "lines": [
+        { "text": "Wren sang the last song without the mic. The back row heard every word." },
+        { "who": "Wren", "text": "My dad came. He sat in the back. He stayed to the end." },
+        { "who": "Dee", "text": "Did he say anything?" },
+        { "who": "Wren", "text": "He said louder." }
+      ]
+    },
+    {
+      "id": "ossuary_2_after_nola", "at": "ossuary_2", "when": "after", "choice": "singer", "option": "nola", "kind": "text", "title": "The quiet set",
+      "lines": [
+        { "text": "Nola sang with her eyes shut. Twelve hundred people didn't make a sound." },
+        { "who": "Nola", "text": "Under the bridge nobody's ever quiet for me. They were quiet on purpose." },
+        { "who": "Pike", "text": "I dropped a stick. They heard it. I'm never living that down." }
+      ]
+    },
+    {
+      "id": "ossuary_3_before", "at": "ossuary_3", "when": "before", "kind": "flyer", "title": "Sold out",
+      "lines": [
+        { "text": "THE OSSUARY - SOLD OUT" },
+        { "text": "Your name is above Grave Tax now. Somebody drew a crown on it in marker." },
+        { "text": "New small print at the bottom: PRESENTED BY BLACK LEDGER RECORDS." }
+      ]
+    },
+    {
+      "id": "ossuary_3_after", "at": "ossuary_3", "when": "after", "kind": "machine", "title": "1 new message",
+      "lines": [
+        { "who": "Vance", "text": "Vance. Black Ledger. You sold out a room I paid to fill. That's a joke. Mostly." },
+        { "who": "Vance", "text": "After your next set I bring paper. Gravewater Arena, a bus, a real studio. Bring a pen." }
+      ]
+    },
+    {
+      "id": "ossuary_4_before", "at": "ossuary_4", "when": "before", "kind": "text", "title": "The Contract",
+      "lines": [
+        { "text": "Vance watches from the wings with a folder under his arm. Pike has drawn a face on his kick drum that looks a lot like him." },
+        { "who": "Dee", "text": "Set first. Paper after." },
+        { "who": "Vance", "text": "Play it like it's already signed." }
+      ]
+    },
+    {
+      "id": "ossuary_4_after", "at": "ossuary_4", "when": "after", "kind": "letter", "title": "Black Ledger Records: an offer",
+      "lines": [
+        { "text": "Gravewater Arena, a tour bus and a real studio. Starting this week." },
+        { "text": "Black Ledger keeps the masters and the name. We pick the singles. The band plays where we say, when we say." },
+        { "text": "Sign at the X. - V." }
+      ]
+    },
+    {
+      "id": "ossuary_4_chosen_sign", "at": "ossuary_4", "when": "chosen", "choice": "vance", "option": "sign", "kind": "text", "title": "Signed",
+      "lines": [
+        { "text": "Vance takes the pen back before the ink is dry." },
+        { "who": "Vance", "text": "Welcome to Black Ledger. Wear this at the arena." },
+        { "text": "A satin label jacket. Your band's name is stitched under his logo, smaller." },
+        { "who": "Dee", "text": "It's warm, at least." }
+      ]
+    },
+    {
+      "id": "ossuary_4_chosen_refuse", "at": "ossuary_4", "when": "chosen", "choice": "vance", "option": "refuse", "kind": "text", "title": "Refused",
+      "lines": [
+        { "text": "You hand the folder back. Vance doesn't take it. He lets it drop." },
+        { "who": "Vance", "text": "Grave Tax will sign in an hour. See you at Gravewater." },
+        { "text": "Dee cuts a patch out of the contract with her pocketknife: DIY FOREVER. It goes on your guitar strap." }
+      ]
+    }
+  ]
+}

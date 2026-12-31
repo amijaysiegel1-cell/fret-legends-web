@@ -1,0 +1,5397 @@
+{
+ "version": 1,
+ "note": "Quick play locks. 'open' songs are open from the start; each 'locked' song opens with a gig or a shop pack. Any song not listed (tutorials, songs you add later) is always open. Made by Tools/make_quickplay.py.",
+ "open": [
+  {
+   "hash": "2899E36CDF5315EC46A6E48457B929121A0BD442",
+   "artist": "Drake",
+   "title": "Red Button"
+  },
+  {
+   "hash": "AE10EBA39F3F9019341212047FD34F1BB18462C5",
+   "artist": "Mac DeMarco",
+   "title": "One More Love Song"
+  },
+  {
+   "hash": "474FA036EA66FC26D05A65092474BFEBF98AAC44",
+   "artist": "JAY-Z & Kanye West",
+   "title": "Ni**as in Paris"
+  },
+  {
+   "hash": "C267BCD2F9301EC21428F2E9176A2E5F5246DFE0",
+   "artist": "otuka",
+   "title": "skin"
+  },
+  {
+   "hash": "0969B52F65E34204506B27E411C38D6E812F3833",
+   "artist": "Eddie Money (WaveGroup)",
+   "title": "Shakin'"
+  },
+  {
+   "hash": "AA2E5CD120E7B23A883B2DCEAF319D82BB7CF164",
+   "artist": "Miley Cyrus",
+   "title": "Fly On The Wall"
+  },
+  {
+   "hash": "4CD1438B416F030091AD891D43F62864038F557F",
+   "artist": "Korn",
+   "title": "You'll Never Find Me"
+  },
+  {
+   "hash": "0B9BE614FFA84FBF28FF51760C57BC316F00585B",
+   "artist": "Deftones",
+   "title": "i think about you all the time"
+  },
+  {
+   "hash": "909FEEC68BDDE96A92C6580ACB51701ED494F146",
+   "artist": "The Neighborhoods",
+   "title": "Parasite"
+  },
+  {
+   "hash": "684F5F1363B9004D71CD8D8C2640A0315236CE6D",
+   "artist": "Phantogram",
+   "title": "Fall In Love"
+  },
+  {
+   "hash": "5F27BCC32C743180D2CB73F901B9A36C760599E0",
+   "artist": "Scandal",
+   "title": "The Warrior"
+  },
+  {
+   "hash": "9668E7D84ABFF3AFFD11F479B106D7A79479EB37",
+   "artist": "Primus",
+   "title": "John the Fisherman"
+  },
+  {
+   "hash": "DEBB73E2A40F096246C909DEF03ADB18FC7968F5",
+   "artist": "Michael Jackson",
+   "title": "P.Y.T (Pretty Young Thing)"
+  },
+  {
+   "hash": "FC100167D96EBE9F56B8E40AF7E027C481BF8627",
+   "artist": "Loathe",
+   "title": "A Sad Cartoon"
+  },
+  {
+   "hash": "7F3EDD044C6064A864E1A69F1C7CC484AA9CB0D7",
+   "artist": "quannnic",
+   "title": "life imitates life"
+  },
+  {
+   "hash": "88CD30B752A4C9A990C392E84365A3ED9241E14C",
+   "artist": "$uicideBoy$",
+   "title": "For the Last Time"
+  },
+  {
+   "hash": "71C00AAF40A183A8E62107EB4C440A4035ECA8FF",
+   "artist": "Razorlight",
+   "title": "America"
+  },
+  {
+   "hash": "6DA3FB609752C03DE83C2878F94117756F2D4CB1",
+   "artist": "Rick Springfield",
+   "title": "Jessie's Girl"
+  },
+  {
+   "hash": "27C56A84DEA21330D58295A4C369F514C0FF7276",
+   "artist": "Pierce The Veil",
+   "title": "Kiss Me Now"
+  },
+  {
+   "hash": "EE4B47F2D10E5A2B4179DE6E0AF48AFF1E1E83FF",
+   "artist": "All Under Heaven",
+   "title": "Alley Cat"
+  },
+  {
+   "hash": "112B125EE7618E7E2FD958422E8362DFDC904BFF",
+   "artist": "Basement",
+   "title": "Whole"
+  },
+  {
+   "hash": "95B3D79BD08BB172617CC4F807ADB7F6BA4AD736",
+   "artist": "Black Label Society",
+   "title": "Fire It Up"
+  },
+  {
+   "hash": "B044F7EB1EABEB9782021630AE77A66ED0407355",
+   "artist": "Negramaro",
+   "title": "Via Le Mani Dagli Occhi"
+  },
+  {
+   "hash": "AB00471A71593D60DB334A33A3CDE4127C56CA4F",
+   "artist": "Judas Priest (WaveGroup)",
+   "title": "You Got Another Thing Comin'"
+  },
+  {
+   "hash": "F0F9C20108C888BBAB434FCBEE67204F50D78140",
+   "artist": "Blondie",
+   "title": "One Way or Another"
+  }
+ ],
+ "packs": [
+  {
+   "id": "pack_01",
+   "name": "Crate Dig #1",
+   "venue": "marrow",
+   "price": 150
+  },
+  {
+   "id": "pack_02",
+   "name": "Crate Dig #2",
+   "venue": "marrow",
+   "price": 200
+  },
+  {
+   "id": "pack_03",
+   "name": "Crate Dig #3",
+   "venue": "marrow",
+   "price": 250
+  },
+  {
+   "id": "pack_04",
+   "name": "Crate Dig #4",
+   "venue": "coldstorage",
+   "price": 300
+  },
+  {
+   "id": "pack_05",
+   "name": "Crate Dig #5",
+   "venue": "coldstorage",
+   "price": 350
+  },
+  {
+   "id": "pack_06",
+   "name": "Crate Dig #6",
+   "venue": "coldstorage",
+   "price": 400
+  },
+  {
+   "id": "pack_07",
+   "name": "Crate Dig #7",
+   "venue": "ossuary",
+   "price": 450
+  },
+  {
+   "id": "pack_08",
+   "name": "Crate Dig #8",
+   "venue": "ossuary",
+   "price": 500
+  },
+  {
+   "id": "pack_09",
+   "name": "Crate Dig #9",
+   "venue": "ossuary",
+   "price": 550
+  },
+  {
+   "id": "pack_10",
+   "name": "Crate Dig #10",
+   "venue": "gravewater",
+   "price": 600
+  },
+  {
+   "id": "pack_11",
+   "name": "Crate Dig #11",
+   "venue": "gravewater",
+   "price": 650
+  },
+  {
+   "id": "pack_12",
+   "name": "Crate Dig #12",
+   "venue": "gravewater",
+   "price": 700
+  }
+ ],
+ "locked": [
+  {
+   "hash": "A18D4192A031D5625589D447FFC32FE3FA907EE6",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "E2CFA1D28F004083029C57E52EE07B7812309206",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "0C43CFD8ACBB00B4DCB6A8BDDEE47D82F8A2B821",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "06438301FAB90DC0F95BC3DD686BBC49C552DFC8",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "7B9EDB2690E05E25C448B246358A40B062FCB736",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "D1FB5E27639E769F2C9607B1281F0BA0B5EE9E1B",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "C5EFA722BFB7931A0E1133A217B7AB54B223DA64",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "9D5588F5E53A19D49951285868D2EC949199E33A",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "472C5319874E6B4436B258380CE2863336FE940D",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "5F741EDB8FEFE9593C31BF85997544E0A61D901F",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "F9954A74B4D273879B39A850F76E9BFBC0CF5F14",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "540F0EFE811896739EED9FAC573497C09316CE04",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "2BD52FE698390AC9C3B1EF67A1D036054F640BEA",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "1ABA554BC3EA2486544446026295615505B0226F",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "6AC9F5AFCAC7B992BAD0B87448E92524176BDFD5",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "1F316C830A669CA90A2C98E604A6AEE53CE1E4A9",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "A3C15C71243D5CF4D4A25A3663B5EF370942DD29",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "39E13208FB19ACCD0F639CFAF0A7577E3CB5C97D",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "B78C344822F3E8545057628D2F42719ADC321CA8",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "0B1D65E39C3DF01595D46C8921F20570AE2BD3DB",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "7814E6BA884F56563EBB19A22475B54CB169F2BB",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "CF8E6BEEDB3E30FC20079EC485C1EE85B1D4024C",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "36F82D6D15D8F36ADC0085B64302EC44BD9EFA19",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "32C14110CB643751C86EFB1E8641055398C6F331",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "3BD28E2D27FC2BB6C196D2509FA435BD5B807CBC",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "BDE4EC27DAF91F127D0EB79EB8FADE5D96F584E0",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "31A82993FCC2CFC908A44B2C302479AF742549BD",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "30C3F9D6D8A0C5BF180FC9CA74AC03AC4B90E4C9",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "8526524C840DA659BBAF28F6CC72B678AFF8D5F2",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "900A842F187A95E77F39637E05AE92BE5E8DC692",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "E40437CC6D2D1BE39F275A9221EC63F364713021",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "1F11AB67F3923F4BAF8E0B9AB9C21B5D1AEE124F",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "CE2D86F98BCF66BFF6BF282697B028DDDF35C817",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "CF25619C60A1549443C48506D9E4C79C61998A7A",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "BB6D2F4821366D8868842983A4FC7D6084BE87E1",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "E3781E71C7F44A13BD921F246055A9AF602CAE2B",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "173EF4B799CE149404E5FE56609E0FD278532449",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "DE3AB6EA193A5467BAA893F6B06E53791260F03A",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "252F315438070EC1B32595BF4A0723DBEC29D0D8",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "9FEF104284261EE8AB65410B898C76CCDF9D9CBF",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "57B42CE7D86CD3EC7AEC053297707686108B420B",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "1BBE52CE7A6872180A96C13C428FCE9B9C21CD34",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "716F73ACEEE77DF6FAE0544261E695E1EC219872",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "B711E46B87A3D5FCED99A8CE059B58023595C8BF",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "BBD3810DD643BC52CFDE8E92308F6142BE80B447",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "D4F30B5B49194EEF519CF9F049C1DE509E985739",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "16833622FA48EAF745A96625A2F87DFF654242EA",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "FF6E66702500D406C2FDAA2B9534AFFF58DD0DE9",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "F8DB28139456FE10E6DFF5F9BEEDC615733E3C15",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "C9345100FACE5F8871F4761928B069D4B8C117DC",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "DE4EE02EE94409E226318F97BAAB422ADA6A6E57",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "575DC3310EE69C12635FA2ECAE3FFB98B778F951",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "A8A96D8F32CD971E80479E0BC64B7504B4820F06",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "35F500ADB262B1DE3B563ADB706EE6823AA81137",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "E2C594952D6D509E6F56E4A2D059DD943ACFF914",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "8FEDD6E44D5B8D618D68FBC779795F1DA1EE97A7",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "28E5B1EC56A34F9EA657F50558707057FF2F1465",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "DE5B41A6CA0ADFC2CE33F6F403E4D595CCF02194",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "E7094F0DB85B69C4724118DC65064EA580ADCFB9",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "11B0C78243176B35CCD5BED6FF60B9B8256CC6A1",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "E20F55952DA93F4B34318027AFA6FC6CE9EA116F",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "B56FD9D43F74C58610A0D2FFBB0A00824BF66BFA",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "61DCEDDD10ED40993B3D0784C671E336EB6D859F",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "52DB0ACAEFA752DDF14C21171E4A1D0DF4FD9F63",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "E0BC30A8A275FCC360C16AE24485F1C5348ABE66",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "ED2DCCA45D1076E4D9E3D14C553AA5315653077D",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "910929D15C1DF484B6DE8DB1F3037D1C17037E64",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "924E25F0DF8D075EBD410A67366C5C95F0EE42AB",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "EE2B7158A0D9C8E2CD80EEBB9CD2BBB56E855752",
+   "opens": {
+    "gig": "epilogue"
+   }
+  },
+  {
+   "hash": "A548E5079648EBD40A10621CB24C7021D6DA87CD",
+   "artist": "Aerosmith (WaveGroup)",
+   "title": "Last Child (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "C55653370B1EE2E7C1D121E7A1033EBDE7D97986",
+   "artist": "Drist",
+   "title": "Arterial Black (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "0118F3B91C834BC028028E1F40DC375E57E1510D",
+   "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+   "title": "Soy Bomb (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "4A39D216FB97A0C699FA5F415E4AF32D6F7A12B1",
+   "artist": "Kiss (WaveGroup)",
+   "title": "Strutter (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "237803C6C00C0445AE6A884520471A4B13C2D5EE",
+   "artist": "Lynyrd Skynyrd (WaveGroup)",
+   "title": "Free Bird (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "00741D5C372F44826C98E3A4DA21A60526F21A89",
+   "artist": "Motograter",
+   "title": "Prophecies (Almost Over)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "E6E87F5152DE5F715FE5DA1724F35D8AAFA68E48",
+   "artist": "My Chemical Romance",
+   "title": "Dead! (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "43B902EA2D49AF0634C968EB08EBFBBB58987AE6",
+   "artist": "Spinal Tap (WaveGroup)",
+   "title": "Tonight I'm Gonna Rock You Tonight (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "49D00018FC80C9ADA423560081B483A40A2C592F",
+   "artist": "Suicidal Tendencies (WaveGroup)",
+   "title": "Institutionalized (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "277805151438A081DD4B620F5D8BF1AE6430C968",
+   "artist": "The Acro-brats",
+   "title": "Laughtrack (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "D37BA29AB23BC4D675AB8AF1C610925002C37BE9",
+   "artist": "The Butthole Surfers (WaveGroup)",
+   "title": "Who Was In My Room Last Night? (Co-op)",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "03ACD41810A177ED18614522D128D1A0ACA8C516",
+   "artist": "Lil Skies",
+   "title": "LUST",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "D0E07992A9971A4CDC5A90D7D9B5024415A5078E",
+   "artist": "Mac Miller",
+   "title": "Ascension",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "D0312736A5F5CFEB94A16197C6070E7D9009ADF8",
+   "artist": "Bilmuri",
+   "title": "Pain",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "B5C9B404682D0A30373BEC322198C0422BDD3D70",
+   "artist": "Linkin Park",
+   "title": "Numb",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "925A851760A20BDB99AA8356ABC884C7BBA7A53F",
+   "artist": "Men I Trust",
+   "title": "Show Me How",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "B39DA229B5A490A2A23F3A1FB744B47DBAB81B03",
+   "artist": "Trippie Redd",
+   "title": "Never Ever Land",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "1550339A96B86078D51A35734FB7BC986881AB53",
+   "artist": "Drake",
+   "title": "GIMME A HUG",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "741BD1F2753176787830058C7813D2AB19AD99F7",
+   "artist": "Nine Vicious Vault",
+   "title": "From The Logo",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "C5907652194BA12DD0EDEA906FA64C1FCF53BC5C",
+   "artist": "Uglyburger0",
+   "title": "Saturday Theme",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "333B32DAD6DAA95F62DFC6FD431B322BDEFBC7AC",
+   "artist": "406ahmad",
+   "title": "Whore",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "E29ABE18056217BDFED3FC059DC3C81BC96D975B",
+   "artist": "Bad Omens",
+   "title": "THE DEATH OF PEACE OF MIND",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "BFABD8E0B19DE0166127AA54E225130931E24637",
+   "artist": "Nine Vicious",
+   "title": "Talk About It",
+   "opens": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "hash": "D197200C000AC072316E4331D63C91CA117134B2",
+   "artist": "Nine Vicious Vault",
+   "title": "Stop Taking Pics",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "5BD10E9D67ED8FBCBA49C9089B7131CB3149A922",
+   "artist": "Amerie",
+   "title": "1 Thing",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "7EFDF26B3C71283DCF7E8B7A3AC7C53D69BB7840",
+   "artist": "Nine Vicious",
+   "title": "Trevon O'Ryan Echols",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "A24E32392F271FB6FC573767647966EEE5798ECC",
+   "artist": "Sabrina Carpenter",
+   "title": "Bed Chem",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "02951CB421DE05C6AFE663EC6283997CEF2C6EA1",
+   "artist": "Silent Hill 3 Mall Scene",
+   "title": "En Nui",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "DFC87395EC5DC772A9F86742FA56D95F85D4E9D2",
+   "artist": "Aphex Twin",
+   "title": "Flim",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "CA1296F27E0C7789F1ADF3C552F893A8EFF0E8ED",
+   "artist": "Mac DeMarco [Your Anxiety Buddy]",
+   "title": "Chamber of Reflection [Cover]",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "AFE24921E950739C245F1C64E65DBDCADC14C982",
+   "artist": "Queen",
+   "title": "We Are the Champions",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "B58D136563DA6911DEEE206308BFD3529355F292",
+   "artist": "Deftones",
+   "title": "Mascara",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "FB1F53F1DAD6C63289DC34FBD06232953DFC53EE",
+   "artist": "Destroy Lonely",
+   "title": "party n get high (interlude)",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "DFA7A92EA496FB08A74B560821D5D856874B2776",
+   "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+   "title": "Hey",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "0F2C476EA75FE22418DF9234D874E365C91D6AA2",
+   "artist": "Young Nudy & Pi'erre Bourne",
+   "title": "Sunflower Seeds",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "67E0D0DC8D9D5310A587BAFCB664ED5C8D12E8A4",
+   "artist": "Chris Isaak",
+   "title": "Wicked Game",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "2D2EDE46D7E85350C38E741EF2109E37DDEF4657",
+   "artist": "Nine Vicious",
+   "title": "Riri",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "D7837630BE39A188B567E540919AF90F4FE126D6",
+   "artist": "Trippie Redd",
+   "title": "Leray",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "301CDA9DBE1963B0E50886CBD2727E8BCD71715D",
+   "artist": "Drake",
+   "title": "8am in Charlotte",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "B807B24297BC6F3063D6337BFA5D603C7F60E709",
+   "artist": "Kodak Black",
+   "title": "Kodak Black - Love and War [Official Audio]",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "40B204901A3F2A18168600365E0DC60A5470ADC3",
+   "artist": "Nine Vicious",
+   "title": "24Hrs",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "E42B8030691BAA3DFF35474E643A8E8318B4776C",
+   "artist": "Skye Sweetnam",
+   "title": "Tangled Up In Me",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "955D3AB407B8E01FBD608E7635FAFF4212442AB1",
+   "artist": "Vacations",
+   "title": "Telephones",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "7D15A8EBB0BC4D620C2A9FB96A56F13C54CCE3C9",
+   "artist": "Deftones",
+   "title": "Rosemary",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "A24423FC5EA8E8106F8A68637B689EA414672F8C",
+   "artist": "Nine Vicious Vault",
+   "title": "Answer Me",
+   "opens": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "hash": "20A942853AA0EA81F6F49DD69B27151739E1D9EF",
+   "artist": "Tyler, The Creator",
+   "title": "Garbage",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "1D02C9FBB874CBD879EDA9540169C04EB426D7BF",
+   "artist": "Coldplay",
+   "title": "Violet Hill",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "F9DAD5B9CAFFFF8249CC90CAEDFBF50DDF838FE3",
+   "artist": "Drake",
+   "title": "TSU",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "8AA9AEB78D22BB7E405B553386B4817A62A46D6C",
+   "artist": "Incubus (WaveGroup)",
+   "title": "Stellar",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "F4ED9F66633A12865494002AF3CBDDB71F809B63",
+   "artist": "Trippie Redd",
+   "title": "It Takes Time",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "D50D00382A430A844F221D558B6CF197F106C637",
+   "artist": "Colbie Caillat",
+   "title": "Bubbly",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "CB7225CF5D385ED3AA1664F23DB1B5907ADA3DB4",
+   "artist": "Doja Cat",
+   "title": "Say So",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "79BE22511FECE56D7E2E3CC9E37BD73AEC574A3C",
+   "artist": "Imogen Heap",
+   "title": "Headlock",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "BF4E3FBAA714B566370499B57B52409E1E6E24E3",
+   "artist": "Playboi Carti, Leven Kali",
+   "title": "Flex",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "EDBAFF6CB00FE6A30FEAD5419BA0EC53057EF741",
+   "artist": "Migos",
+   "title": "Walk It Talk It (feat. Drake)",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "7DD9EC39ABB971C3358762716E23F76761A01B4C",
+   "artist": "Playboi Carti",
+   "title": "AHH YEA",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "42BC97344AAADEF36DC22EC931C8C8E044800E5E",
+   "artist": "Trippie Redd",
+   "title": "Love Scars",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "1504F2D309C6EE0ACA307627689C8180149D1903",
+   "artist": "Trippie Redd",
+   "title": "Taking A Walk",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "AB0E4832EB40301ECC2BD8CEAF2690263AF1F8A2",
+   "artist": "Drake, Young Thug, 21 Savage",
+   "title": "It's Up (feat. Young Thug & 21 Savage)",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "8720546976535DDC3D6BBC30E9DC71CD8C2E80A0",
+   "artist": "PARTYNEXTDOOR, Drake",
+   "title": "SOMETHING ABOUT YOU",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "054345DF1E83D060C58AA01B665288401D473A2D",
+   "artist": "R.E.M.",
+   "title": "The One I Love",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "98D9AB2FD2C192DC6520FF992145400E72472677",
+   "artist": "A Perfect Circle",
+   "title": "3 Libras",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "1298CF7EA3D823DBB3C22A2944F649420881CB99",
+   "artist": "Boston (WaveGroup)",
+   "title": "More Than A Feeling",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "C0B64A69498A6200B7AD9669FDD9660798BCFCE4",
+   "artist": "Diplo, Trippie Redd",
+   "title": "Wish (feat. Trippie Redd) - Trippie Mix",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "85FABF702EC1CC53E711FAEA3ED8EFE77D3BBB0B",
+   "artist": "Mac DeMarco",
+   "title": "For the First Time",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "AA79197081F5D010B12B1EF7D7EFB738DB82071B",
+   "artist": "Deftones",
+   "title": "Rx Queen",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "CE951176AC6CC36A9DE30ACAD10A289F7F24B09B",
+   "artist": "Drake",
+   "title": "Feel No Ways",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "9BE0B85E0EB6FB6D7B0144C3CF1C53DEC43AA994",
+   "artist": "Nine Vicious",
+   "title": "Sing To Your Heart",
+   "opens": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "hash": "C96CE50301F25AD6D69C9AED9DDA4E7AF7CC2075",
+   "artist": "Panchiko",
+   "title": "Until I Know",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "8EA0693CF0A81527E3B4DCD9DEBB71D1E1C61117",
+   "artist": "Foreigner vs DJ Z-Trip ft. Murs",
+   "title": "Jukebox Hero vs DJ Hero",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "3AEC67ECED7B3F4E621039DDD8E03042BF97FB38",
+   "artist": "Nine Vicious",
+   "title": "Outro",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "212C5B38BA6522DE11630DCDBEEB5366821811FD",
+   "artist": "Destroy Lonely",
+   "title": "vvs valentine",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "9DE419EC92D6D4BA9EAB2E11265BC2316B569AAF",
+   "artist": "Drake & 21 Savage",
+   "title": "Rich Flex",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "A1B6F3DA23C544D13EE18318D673A29309A4CC12",
+   "artist": "OK Go",
+   "title": "Do What You Want",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "1EF4F6A21D57148C61F75A4065BA041D0329CBE4",
+   "artist": "Uglyburger0",
+   "title": "Monday Theme",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "B4F9DA06AA24FA86A318B63D68727F6B407EF93B",
+   "artist": "ZZ Top (WaveGroup)",
+   "title": "Sharp Dressed Man",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "45517C243335F1CBC7308508C939BAF0E326B468",
+   "artist": "Avril Lavigne",
+   "title": "When You're Gone",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "52E113DFD9EB8EA1A717CFBFB7744164C619F11F",
+   "artist": "Future",
+   "title": "WAIT FOR U (feat. Drake & Tems)",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "6D6AA981229E1EEA029A76C689D0E82F5A10A1AA",
+   "artist": "Stone Temple Pilots",
+   "title": "Creep",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "78DD32CD84CA47E0A6D9A57EA6E3A726CC14A5E4",
+   "artist": "Creed",
+   "title": "With Arms Wide Open",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "AC1348159A0974E5D106965953739A6829D595CA",
+   "artist": "Deftones",
+   "title": "Phantom Bride",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "8EB49C30B2D055AB28C184E346C0F41195330261",
+   "artist": "Drake, J. Cole",
+   "title": "First Person Shooter (feat. J. Cole)",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "570A5E974BDA2CA4CFECADCA40560D6BBD3DC6E2",
+   "artist": "Steve Lacy",
+   "title": "Helmet",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "95BF3036BAA7C6935AAB5A5D4B479523ED15ADDA",
+   "artist": "Count Zero",
+   "title": "Radium Eyes",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "8A63094F2E29F718CDA0664BC56E08F012A60035",
+   "artist": "Destroy Lonely",
+   "title": "JETLGGD",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "715052A2FB1AD227BF592E32E53F14EADBE28B4A",
+   "artist": "Sublime",
+   "title": "Doin' Time",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "0306F20785E73105C2ECAE6164BFFDA12E0986E3",
+   "artist": "Count Zero",
+   "title": "Sail Your Ship By",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "DC979CC9371DDC0BEE3FCFF727F8D1F55BF0056C",
+   "artist": "Deftones",
+   "title": "976-EVIL",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "3D3175266A4591686F09E4176CE19CECC4F1A4D9",
+   "artist": "Drake",
+   "title": "Sticky",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "6754CDD113247E0E574F974CE953433450AD0699",
+   "artist": "Title Fight",
+   "title": "Lefty",
+   "opens": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "hash": "EDD9C1E276D8ABA00E4EFA6C733B3AEBBE6EDEBA",
+   "artist": "Deftones",
+   "title": "What Happened To You?",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "EC4CE005B44EBA1A5D8685F8E00DAB730644B8D7",
+   "artist": "Limp Bizkit",
+   "title": "Behind Blue Eyes",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "05FF5E4E214A57CD447A821E28C27430BBC92942",
+   "artist": "The Upper Crust",
+   "title": "Eureka, I've Found Love",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "AFFB6862C042C6025E706548F7A631837AEA102D",
+   "artist": "Accept (WaveGroup)",
+   "title": "Balls to the Wall",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "08C41418B8737840391C92B80FA5699A6C2C820E",
+   "artist": "Free",
+   "title": "All Right Now",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "A2A62BC12B137CB36945A43CBC88C977FE163B96",
+   "artist": "Snoop Dogg",
+   "title": "Beautiful",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "78C3C3DF218B2589E0AAC130ADD8CC839FE4DB12",
+   "artist": "The Rolling Stones (WaveGroup)",
+   "title": "Can't You Hear Me Knockin'",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "31606F3A4BB615D012F7F18EDC4F377C3502DE0D",
+   "artist": "Linkin Park",
+   "title": "Lost",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "007E49E1CC6DC8E794DC09C8A9670FC8A7D03CFE",
+   "artist": "Nirvana",
+   "title": "Heart-Shaped Box",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "5496C76603206209441F7B0548767C34F8D1ACE6",
+   "artist": "Superheaven",
+   "title": "Sponge",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "4ED68BCCC88FE0172B4CF10045F7030AB083CC31",
+   "artist": "Drake",
+   "title": "Push Ups",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "AE654C47BA38D7471066F74251DE1BF35DAAFD0C",
+   "artist": "Kendrick Lamar",
+   "title": "Money Trees (ft. Jay Rock)",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "9D21AFD39DCF60205CF4C0451C9ECF53EC909EE9",
+   "artist": "Queen (WaveGroup)",
+   "title": "Killer Queen",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "1F63C9BEC4EB856FEF40929690FD5D4361FDECB1",
+   "artist": "Black Sabbath (WaveGroup)",
+   "title": "Iron Man",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "535223601882452633433B3D85EF6F907FACCE9E",
+   "artist": "Sammy Hagar",
+   "title": "I Can't Drive 55",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "ED9386A197ED5BA62CF21F3277895196B0336DF0",
+   "artist": "Skid Row (WaveGroup)",
+   "title": "18 And Life",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "C552B6B76E02BE236F2A8983840244CD8365B9F7",
+   "artist": "Anarchy Club",
+   "title": "Behind The Mask",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "F12956FE9E9AF306599E325E2C01D644B4A7CFF1",
+   "artist": "Justin Timberlake",
+   "title": "Rock Your Body",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "961C6AE7888B0845265ADFD215217040036D6F32",
+   "artist": "Kaiser Chiefs",
+   "title": "Ruby",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "6F01ABC78CB7A0421DFDA959C04EBD7BFB5BBCD7",
+   "artist": "The Exies (WaveGroup)",
+   "title": "Hey You",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "0C611C4635A7FC1D4289CDD53550AD2F1DECF849",
+   "artist": "Bad Omens",
+   "title": "CONCRETE JUNGLE",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "6F4AAB13324C2AAACCB7E7073C5C083A8AA1E0DA",
+   "artist": "La Dispute",
+   "title": "Such Small Hands",
+   "opens": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "hash": "4647C4678D9D9D681271DFC69AC41C072A687424",
+   "artist": "Tokio Hotel",
+   "title": "Monsoon",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "E25A396C00FEFA810D9A25C18FCC76C9C2FFEF79",
+   "artist": "Deftones",
+   "title": "Ohms",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "47207B41AF4174F3E74CD60B6F61234E33F6DE76",
+   "artist": "Franz Ferdinand",
+   "title": "The Fallen",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "CC1314EEDE65C90BCE50702FB1686DE22CE646F8",
+   "artist": "Playboi Carti",
+   "title": "DIFFERENT DAY",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "1468D888E605C5D45FAB4A142A8D0D31D427FEEB",
+   "artist": "Bon Jovi",
+   "title": "You Give Love a Bad Name",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "F2623D6B52FF5E26F7A993ABC7E48E2922304CC8",
+   "artist": "Drake",
+   "title": "Come Thru",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "637E7151960E751D9ECDFE2A5265AB83402F9B6E",
+   "artist": "Phantom Planet",
+   "title": "Do the Panic",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "D65F5671C594B43B287F9878CD6ACE5F69E7324A",
+   "artist": "Alice Cooper (WaveGroup)",
+   "title": "Billion Dollar Babies",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "99C5498892981B22815308E29B20EDD17D7B3F2C",
+   "artist": "Deftones",
+   "title": "Cherry Waves",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "72329136E919557CD6C274FE349E2A666AF2C1D4",
+   "artist": "Linkin Park",
+   "title": "Given Up",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "D26EBBF4E3230A01CF6FAB8F2506200DE4AA218F",
+   "artist": "Trippie Redd, Reese LAFLARE, Young Thug",
+   "title": "Forever Ever (feat. Young Thug & Reese LAFLARE)",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "7272299DE5CEDBC2559C7122AB8F496769789152",
+   "artist": "Zeruel",
+   "title": "Oztroja",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "072B4BCBD514F6F6F2E9D5D0109EDA38E9900B28",
+   "artist": "Drake",
+   "title": "NOKIA",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "EF90AF9E30AF44B6C18FBF21C6D49669AC5116C4",
+   "artist": "The Acro-Brats",
+   "title": "Callout",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "6796DA49CEF8F5D15AD4E06425BFA839DDA7BBEB",
+   "artist": "Weezer vs Evidence, The Alchemist, Aceyalone, Rakaa & 88 Keys",
+   "title": "Beverly Hills vs Fresh Rhymes and Videotape",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "1A3BF639AB660C5586C9A1C6892959DDA3EBCDE3",
+   "artist": "Alexisonfire",
+   "title": "This Could Be Anywhere In The World",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "2B9B187701E46EFD09FC5E768BA2FCC83F8C2B05",
+   "artist": "Mac DeMarco",
+   "title": "Moonlight on the River",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "C89644F8AA18704F0296CF63BE964EA8EAF98EC8",
+   "artist": "Modern Color",
+   "title": "Opiate",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "3A960C6B19AE75EDA7793A05DF1855387874BBB8",
+   "artist": "Panchiko",
+   "title": "Until I Know",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "4E0D8905BDFDF9D4FF3BAF1D4C7C8B96227D4F7D",
+   "artist": "Lady Radiator",
+   "title": "Box Turtle, Magnificent Isn't She",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "F91943426767FBF433BDDC0550E93A39490BBB2B",
+   "artist": "Maroon 5",
+   "title": "This Love",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "D9A6BCFD81CFF43E8C13AE3BBCFBFE28B1946678",
+   "artist": "Deftones",
+   "title": "Beauty School",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "8DD3B6DDDE636556E4B2E475988B86E4A3ECF446",
+   "artist": "Michael Jackson",
+   "title": "Remember the Time",
+   "opens": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "hash": "D07AD28643390910E5FB1665D136EF144CECEAEB",
+   "artist": "Phoenix",
+   "title": "Everything Is Everything",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "7D7F6A22A966D272194B17A89258F81D74311AC2",
+   "artist": "Treaty Oak Revival",
+   "title": "Missed Call",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "9C1EA14B0DB0B3E142F7FDFFEE3F0B3381B5F579",
+   "artist": "Dean Blunt",
+   "title": "9",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "4F64DBAC0501824EDAABA6912B132E993A085322",
+   "artist": "Madvillain",
+   "title": "All Caps",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "7E0A6187D8C7F2380E5CB22148F0C64B90CFDAA9",
+   "artist": "Playboi Carti, The Weeknd",
+   "title": "RATHER LIE (with The Weeknd)",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "F4F0D87D1043496A18514B3E6DA2B56AE75770E2",
+   "artist": "Billy Squier vs N.E.R.D.",
+   "title": "Big Beat vs Lapdance",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "873426262CD47ED8DAC7B694253EAA09F3E54C87",
+   "artist": "Deftones",
+   "title": "my mind is a mountain",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "7CDFE3E7D063E5320BCD28A901A300144188C905",
+   "artist": "HUM",
+   "title": "Step into You",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "88A68AFF25ED979E68272175FC02BD48F817C993",
+   "artist": "Creed",
+   "title": "One Last Breath",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "AA5EDF5AD3603E370DEE9ADCAB706C7C48503F52",
+   "artist": "Daft Punk [TobyGames]",
+   "title": "Get Lucky [Cover]",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "9C0A35F94164D15C8931F57638A922D12F0D86CA",
+   "artist": "Lil Uzi Vert",
+   "title": "20 Min",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "DCAFA3B8314949B21C6F6A181D8EF4DC68A8D8A3",
+   "artist": "Creed",
+   "title": "My Own Prison",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "FE30EBABA5A2C4CBAFD390D9300A36200E01D627",
+   "artist": "Skid Row (WaveGroup)",
+   "title": "Youth Gone Wild",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "812FEBFC26E2CF5109D7CD97D9AFDEEBD29B09A8",
+   "artist": "The Rasmus",
+   "title": "In the Shadows",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "8E7553C762ECF2EDF7B7A37EB5EF87B12A9BAF7E",
+   "artist": "Billy Squier (WaveGroup)",
+   "title": "Lonely Is The Night",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "E943BB89A7DD4A3EC75311DCAF6A5541DF54620E",
+   "artist": "Blind Melon",
+   "title": "No Rain",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "0DA1E97178CBF8807076F14E6CCEAC429577A40F",
+   "artist": "Godsmack",
+   "title": "I Stand Alone",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "585A7A827B086C1A75C52873B1E3189AB189C899",
+   "artist": "Creed",
+   "title": "My Sacrifice",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "A51055228623FDFE52A1481BD2019723F366D080",
+   "artist": "Linkin Park",
+   "title": "Lying from You",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "866B6BBD55CF2AFE1384FA71AF1EA301BEA1C8EB",
+   "artist": "Rancid (WaveGroup)",
+   "title": "Salvation",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "8C9F8B282952548B97C8786EFD9B4F63C58F11D5",
+   "artist": "The Amazing Crowns",
+   "title": "Mr. Fix It",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "8916E4EFDB33EC9B4F27747148C2EF7821BE1738",
+   "artist": "Wild Cherry vs Gang Starr",
+   "title": "Play That Funky Music vs Just to Get a Rep",
+   "opens": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "hash": "5E633A5F4C0CA82C967929DC6451F50731778317",
+   "artist": "Linkin Park",
+   "title": "Somewhere I Belong",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "1D71E7BC59E6F472A5E210842B78539158CE81E4",
+   "artist": "Nine Vicious",
+   "title": "Anytime",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "030083ED245D8C83B1DDECBA32085375F824C3BA",
+   "artist": "Lenny Kravitz",
+   "title": "Where Are We Runnin'?",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "993E2A0C1D46949EFFC15DC795D32D24CCB36AF4",
+   "artist": "Smash Mouth",
+   "title": "All Star",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "7D138F6CC680C7EAC45980C7A66539E9C5D5EF83",
+   "artist": "Deluxe",
+   "title": "Que No",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "C55A4A8A50D08261757BE688C326DE947A98F23B",
+   "artist": "Mötley Crüe (WaveGroup)",
+   "title": "Shout At The Devil",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "36E56E976A426763D61ECBC3A76C559787B574BF",
+   "artist": "Seether",
+   "title": "Remedy",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "8D2BCF157F11AE55C9E70B11A9C43F9FABB878D1",
+   "artist": "Survivor",
+   "title": "Eye of the Tiger",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "09C3CB1246937A79B05CBCDF7D47DE62EDAF0948",
+   "artist": "Deftones",
+   "title": "Entombed",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "5A412CA47B375EDBA89551B45AD766440C983DD3",
+   "artist": "Deftones",
+   "title": "Passenger",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "64BDB47932721872271C5BF9746CCF24D98983AB",
+   "artist": "The Duke Spirit",
+   "title": "Lassoo",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "35978B9247B8BFE67AB45C13E9FE7C28FAF0298A",
+   "artist": "Deftones",
+   "title": "Gauze",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "6A7760CA7CE90F9FA9C55A71956CB603D866AD3E",
+   "artist": "Made In Mexico",
+   "title": "Farewell Myth",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "CE2265D623028CB662D31BFE794CF7ADA6714D15",
+   "artist": "Toadies",
+   "title": "Possum Kingdom",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "733A33435CA356B5DEF95C173C6637563D3FD2A5",
+   "artist": "Twisted Sister",
+   "title": "We're Not Gonna Take It",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "60E0E8B67C730D5D684C757745AE9BA57A8D93DF",
+   "artist": "Michael Jackson",
+   "title": "Baby Be Mine",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "1362908002E42E754F74A7D3A71B464291792D13",
+   "artist": "The Kooks",
+   "title": "Always Where I Need to Be",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "36FA573514395BBB04CB499116AA966C4D0422E1",
+   "artist": "Deftones",
+   "title": "Needles and Pins",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "C2FF2FBDEF095C90F4488273795557CB9848921D",
+   "artist": "Kansas (WaveGroup)",
+   "title": "Carry On Wayward Son",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "1004DF6A87F0A96D06AB85262E1BA7E40D3AB561",
+   "artist": "The Donnas (WaveGroup)",
+   "title": "Take It Off",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "BD5876320F0E2EA180F5818FED900C0D5989404D",
+   "artist": "$UICIDEBOY$",
+   "title": "Are You Going To See The Rose In The Vase, Or The Dust On The Table?",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "6006C5222C6B724D66C16095DF3610F7DA57123B",
+   "artist": "Journey",
+   "title": "Any Way You Want It",
+   "opens": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "hash": "24FDE19D43BC83D7457DB89173C348C5067655B6",
+   "artist": "Red Hot Chili Peppers",
+   "title": "Can't Stop",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "DC7DF27ACB16E2E180B3D897BC8B90D8C6D7FD58",
+   "artist": "Yeat",
+   "title": "Mysëlf",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "BE4F0A36AE22C678784DA1E05E0183D28757C2AB",
+   "artist": "Bruno Mars",
+   "title": "Just the Way You Are",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "BEE7F4AF63FD79D3DAD586B717E018EE0B6173D2",
+   "artist": "Holywatr",
+   "title": "loose ends",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "7E212C119602D694E92EDDF866E284043EC6C2D4",
+   "artist": "Julia Wolf",
+   "title": "In My Room",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "CB9FDED2C26B666B3507674D74BBAED5A66EE1AE",
+   "artist": "Radiohead [Jorge Drexler]",
+   "title": "High and Dry [Cover]",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "6B90D3A7DC25D5164E6C875CB20D25C8BC370D29",
+   "artist": "Stevie Ray Vaughan (WaveGroup)",
+   "title": "Texas Flood",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "15948429E8A04B61A0F147EF879FBC832906F94B",
+   "artist": "Sublime",
+   "title": "Wrong Way",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "C298DC0D8BA09A6FFFF8448ED7031DE9FA2D8EA2",
+   "artist": "The Vapors (WaveGroup)",
+   "title": "Turning Japanese",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "2159D6577EAE441430CC54E3A732BCF5F1C1E7D7",
+   "artist": "Deftones",
+   "title": "Headless",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "AC2CE12FC62D0959056C87C3E2385DFC6419030D",
+   "artist": "Deftones",
+   "title": "Minerva",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "589B4926FC8C9C56659D19F56B14BF7851F95A02",
+   "artist": "The All-American Rejects",
+   "title": "Dirty Little Secret",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "ADD2DA0303F423F62AEE27EA16634F4600BDB58F",
+   "artist": "Anarchy Club",
+   "title": "Collide",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "04445CD2145F171A80F4948B50F7908F592519E2",
+   "artist": "Every Time I Die",
+   "title": "The New Black",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "9A4C2FBB0467E0F0E88AF1328D3E625D38A2C1E6",
+   "artist": "Movements",
+   "title": "Daylily",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "B81537C96A99C4CDD86D2BB400BA109CAA4251E7",
+   "artist": "The Jackson 5 vs Third Eye Blind",
+   "title": "I Want You Back vs Semi-Charmed Life",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "A133D4F45E320406BB6882EAA53F894CD9033C44",
+   "artist": "Bad Omens",
+   "title": "Nowhere to Go",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "14A2B9CED7AF3C483F1F2B78A1EE4D5DB8498F64",
+   "artist": "Los Lonely Boys",
+   "title": "Heaven",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "16FC5007B36901F07117AF7A07DA3CBAEF5C5C37",
+   "artist": "Bring Me The Horizon",
+   "title": "AmEN! (ft. Lil Uzi Vert & Daryl Palumbo)",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "F7561D2F4361EBD6B722AF4C98751A30EC5B74CE",
+   "artist": "Finger Eleven",
+   "title": "Paralyzer",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "0BC0670C481A7C718D87CA3237D62180BD67CC49",
+   "artist": "Loathe",
+   "title": "New Faces In The Dark",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "830E611C9B952A76256511BC77D450ABAA1763EE",
+   "artist": "The Allman Brothers Band (WaveGroup)",
+   "title": "Jessica",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "001F5F8C60DBDEA1BDE8EA9E9B47BDD742D31829",
+   "artist": "Uglyburger0",
+   "title": "Friday Theme",
+   "opens": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "hash": "FB9E18BECF1A89EC5281C3781F09A91FA1A47F51",
+   "artist": "julie",
+   "title": "skipping tiles",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "E6A32D7B847B16A648560E88CE05B6D5B489AB1C",
+   "artist": "Superheaven",
+   "title": "Life In A Jar",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "321D8111A6E1DC38288C4E09784FBD20AFEFEAC8",
+   "artist": "The Fratellis",
+   "title": "Chelsea Dagger",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "E3EEE62EED87B6913EE88BE5952572ACFE6E37E6",
+   "artist": "Bruno Mars",
+   "title": "Grenade",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "17963C1DFD9746C62EA358EE943AC059A5827F70",
+   "artist": "Limp Bizkit",
+   "title": "Faith (George Michael cover)",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "CDD9C590887FEC011A700488D4BA9FA381F5394A",
+   "artist": "Limp Bizkit",
+   "title": "Nookie",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "AD82CD84CA35D1047C5E86B1658471D029B7A7A5",
+   "artist": "System of a Down",
+   "title": "Aerials",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "37F701619673A2A78A7DE84D46C6D7CB12A89B3E",
+   "artist": "Héroes Del Silencio",
+   "title": "Avalancha",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "2CFAAC559E199A1ADB35EC5DA59FB03C4FE705AB",
+   "artist": "Kublai Khan TX",
+   "title": "Darwinism",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "CF9DEA45B4BEABC02F95D17B976AE395DDFE0096",
+   "artist": "Skillet",
+   "title": "Monster",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "EF6B704BBFBF35BC0A7B75E2C075FB0C1F2FA75E",
+   "artist": "Bad Religion (WaveGroup)",
+   "title": "Infected",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "AE95D3013B829779351E75936186B2A97283D92A",
+   "artist": "Finley",
+   "title": "Diventerai Una Star",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "2B8D949FBF61294D213FDA1A3F14D7C0A76D34FE",
+   "artist": "Incubus",
+   "title": "Wish You Were Here",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "619163CF8A5F112E2F6AEFCDE91F8037C788BFFD",
+   "artist": "Mac Miller",
+   "title": "Cinderella (feat. Ty Dolla $ign)",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "643FC443412978B6E95FFBF133C454FBF148191B",
+   "artist": "Motorhead (WaveGroup)",
+   "title": "Ace Of Spades",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "C2235D8C39D2EDB3769C77687C026A9E057790B3",
+   "artist": "Red Hot Chili Peppers (WaveGroup)",
+   "title": "Higher Ground",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "E66E6EE784E6B9AFF0C4DAA2D8B172B7EFAFEC56",
+   "artist": "Van Halen (WaveGroup)",
+   "title": "You Really Got Me",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "13D45EEEF066A2E9A3AC9914C7F5DD332ED348E8",
+   "artist": "Veruca Salt",
+   "title": "Volcano Girls",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "C0A5123E71F7EC1E3DF46A68521990CA892848A6",
+   "artist": "Incubus",
+   "title": "Pardon Me",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "68E20C9EB0AA081111FAEDD791A4BDA6C49EA788",
+   "artist": "Pat Benatar",
+   "title": "Hit Me With Your Best Shot",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "B06A2843A1369E6430FCE5D05222D9D772DEEDC2",
+   "artist": "Quiet Riot (WaveGroup)",
+   "title": "(Bang Your Head) Metal Health",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "0776FE0EDEF473926E18C30FC651962FF5FED075",
+   "artist": "Tokio Hotel",
+   "title": "Ready, Set, Go!",
+   "opens": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "hash": "887ECAC14A4CFE548E3B0103231F84CD03FBB3D5",
+   "artist": "Cream (WaveGroup)",
+   "title": "Crossroads",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "5EE79C8C8262802722BA64EC951CE9064DDC7C1B",
+   "artist": "Deftones",
+   "title": "Around the Fur",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "7FA4AB44A73E72453C3DF221A2DA5C91D7AB810C",
+   "artist": "Franz Ferdinand (WaveGroup)",
+   "title": "Take Me Out",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "96182023444ED4337253F6D614CC765CB8B60569",
+   "artist": "Thirty Seconds To Mars",
+   "title": "The Kill",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "5D8EE3269EA3FFA3D607A8EC0B48EE41C69AB500",
+   "artist": "David Bowie (WaveGroup)",
+   "title": "Ziggy Stardust",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "12BED68C75F1672E0F000194E00D7ED399CB4357",
+   "artist": "Evanescence",
+   "title": "Sweet Sacrifice",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "E65C30C4478D2CB9076B8891847FC6E4E70CB1E7",
+   "artist": "Sleeping With Sirens",
+   "title": "If You Can't Hang",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "9BC455803CB24015D67429C27697682B6DF90D6A",
+   "artist": "Stone Temple Pilots",
+   "title": "Down",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "584827D50368F052805089F2545336C6FA8FCE18",
+   "artist": "AFI",
+   "title": "Miss Murder",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "66AECCB067DF6D0BFB8448564387347B373045EE",
+   "artist": "Dio (WaveGroup)",
+   "title": "Holy Diver",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "9A06D6837CE277DB36708FA9189400E2FF3FBE03",
+   "artist": "My Chemical Romance",
+   "title": "The Ghost of You",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "C287D52CA6DB257FC4F327E8F228F1AC81A3CC97",
+   "artist": "Stardust",
+   "title": "Music Sounds Better With You",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "20C8F323C81ACE394C6AC37ACDFA6283BC1E7010",
+   "artist": "Guano Apes",
+   "title": "You Can't Stop Me",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "366E99A0EEFF920E31852B0230FB93FC28E34F6E",
+   "artist": "Mindless Self Indulgence",
+   "title": "What Do They Know?",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "31965472F9FC31DC39B0F58FA1D52F0506820CF5",
+   "artist": "Voivod",
+   "title": "X-Stream",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "E66D262F241C9E62219D1C8BEACE375664D17E11",
+   "artist": "Alice in Chains",
+   "title": "Nutshell",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "D824D7821D04707B67ABF7A9714BC8B81CF614D1",
+   "artist": "Bad Omens, Poppy",
+   "title": "V.A.N",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "ADDE55C0D92D908808CBF7B99EA98D33B65B1141",
+   "artist": "Pierce the Veil",
+   "title": "Circles",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "79AA02DB45FED3B0D844A209EE6E8045D9CB3DA2",
+   "artist": "The Smiths",
+   "title": "Heaven Knows I'm Miserable Now",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "3EAA709F5DE2BBB91F5DE987E09CD0A1A8185B5E",
+   "artist": "Angels & Airwaves",
+   "title": "Call to Arms",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "5085014FB1FC1F9B5C20E515DCF4FD727C713032",
+   "artist": "Helmet (WaveGroup)",
+   "title": "Unsung",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "21F8BCCA58208ADCCDCB78A4A053CA8A099A6C28",
+   "artist": "Deftones",
+   "title": "Back to School (Mini Maggit)",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "3D4ACF6B6169FAD6FA5904B9A431EA461863BE47",
+   "artist": "Destroy Lonely",
+   "title": "MONSTER",
+   "opens": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "hash": "E026CF78D067FF0B795DDFCD22C264605861E857",
+   "artist": "Rick Derringer (WaveGroup)",
+   "title": "Rock and Roll Hoochie Koo",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "58B68BD300F7FA2249EA7D91EA684FAC6D9028EB",
+   "artist": "Stone Temple Pilots (WaveGroup)",
+   "title": "Trippin' on a Hole in a Paper Heart",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "E5AC1FFBD2C35F1485C810E4E2E8F66254FAC97E",
+   "artist": "The Edgar Winter Group",
+   "title": "Free Ride",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "5383ED689B09F1B68145DF5CE31309AD0632CDB7",
+   "artist": "Lenny Kravitz",
+   "title": "Are You Gonna Go My Way",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "3D610F54481DD8C227399FCE54B0547E4B538E0E",
+   "artist": "Static Dress",
+   "title": "Lye solution",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "172E9444B95ADE7F8FBB14FB7693B263D67C25CF",
+   "artist": "Deftones",
+   "title": "Be Quiet and Drive (Far Away)",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "60E9EDA513AFCCFA52E56BA05C96C74205A4F467",
+   "artist": "Jet",
+   "title": "Are You Gonna Be My Girl",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "245507B79B4FA49798DD9AAA2A268E7E521F3406",
+   "artist": "Poison (WaveGroup)",
+   "title": "Ain't Nothin But A Good Time",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "ACC90A823F18FEEE11BC3DE84D9FA39A1E050642",
+   "artist": "The Smashing Pumpkins",
+   "title": "Tarantula",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "1CA438741B40CF6FF9B117C38B822B931BAE9F1C",
+   "artist": "Circa Survive",
+   "title": "The Difference Between Medicine and Poison Is In The Dose",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "79E81E6C12ED9E9FC98692E4F1260ADD099EAF3F",
+   "artist": "Flock of Seagulls",
+   "title": "I Ran (So Far Away)",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "417FFFA03702783FC750F956A6D3D5ABC62D84F3",
+   "artist": "Placebo",
+   "title": "The Bitter End",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "49691C32BBCE03CEDFFB131D457D922B3A0EA0A7",
+   "artist": "Modest Mouse",
+   "title": "Dashboard",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "D9A41D86CAE2728BBD76488E71A3904D8CCDBDC3",
+   "artist": "The Police (WaveGroup)",
+   "title": "Synchronicity II",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "32DBB2A288A88B540755694718F70F329438F513",
+   "artist": "Title Fight",
+   "title": "27",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "F1035DF5493B0FA5720CA4FDF2EB371B8D99A69E",
+   "artist": "otuka",
+   "title": "let me go",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "719A12D23279E78BAE272299E8BC5FC24650968C",
+   "artist": "PinkPantheress",
+   "title": "Boy's a liar",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "F8B8130EBC347A65BAEC35AFAA8070DAEA94D2DA",
+   "artist": "PinkPantheress",
+   "title": "Boy's a liar Pt.2 (feat. Ice Spice)",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "581FE29B104FA09700AEBA345D1FC626A0E20F15",
+   "artist": "Din",
+   "title": "Fly On The Wall",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "F2F82AF6BFDCD46844AA45F121E28A2795B70F4C",
+   "artist": "Electric Touch",
+   "title": "Give Me A Sign",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "441187894DD7D6BC72A9E1DEF40B9A1120C0AA28",
+   "artist": "Static Dress",
+   "title": "sweet.",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "13413ADFFF26D1BEFF2B1A045B487A183B7CC971",
+   "artist": "Deftones",
+   "title": "Engine No. 9",
+   "opens": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "hash": "E348E28B2873E4F4E199CCC71B7B816AAC63B204",
+   "artist": "Pierce The Veil",
+   "title": "One Hundred Sleepless Nights",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "E07920BC8E023726F767EFD49B80B92B153BB331",
+   "artist": "Stray Cats",
+   "title": "Stray Cat Strut",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "A0B9627941479C41B6B83F7A6F5BF9724FC40D14",
+   "artist": "Basement",
+   "title": "Promise Everything",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "54ADA3FEABF05D1C734CB552C0CDF2666BA0FE9A",
+   "artist": "The Last Vegas",
+   "title": "Raw Dog",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "0C405DE556ADFEB6601A85F20CFDAAC49BFDE5F9",
+   "artist": "The Romantics (WaveGroup)",
+   "title": "What I Like About You",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "C37C2759F008E1ACCDC1A8204D37C610D095080B",
+   "artist": "vianova",
+   "title": "Uh Yaya",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "C3588FAFF74AE0CD482EFFD1DAF728775AD1C499",
+   "artist": "(Hed) P.E.",
+   "title": "Renegade",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "3F98CE03AF282416CD9188FC6925D7CBE1B69770",
+   "artist": "Burning Brides (WaveGroup)",
+   "title": "Heart Full of Black",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "259BB94CB97AC3E2A27B3DB43D0587E47C2741F5",
+   "artist": "Fall Out Boy",
+   "title": "This Ain't a Scene, It's an Arms Race",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "E305AFE34606DD312AAE082C7267A14ED955DF0D",
+   "artist": "Motograter",
+   "title": "Suffocate",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "D99DF226539CC8822856036BEF6FC8657A5991DA",
+   "artist": "Sum 41",
+   "title": "Still Waiting",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "DBD35679B8AC9C6188CD1B08F46003BCC2F2F7F8",
+   "artist": "Deftones",
+   "title": "7 Words",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "B27D3D24A5B6E15D6D5B20CF68C1985B7416A733",
+   "artist": "Graveyard BBQ",
+   "title": "Cheat on the Church",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "2347F133D4D1F445713B062576AA0FE836BBC898",
+   "artist": "The Butthole Surfers (WaveGroup)",
+   "title": "Who Was In My Room Last Night?",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "16CAE8F5E4C82C7DB46431BA4E489D82A6531BC0",
+   "artist": "Alice in Chains (WaveGroup)",
+   "title": "Them Bones",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "600D9CFDAE21958FB497EF192C3910B67756281C",
+   "artist": "FreezePop",
+   "title": "Less Talk More Rokk",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "66A2D8C4CF4D1D14BA13F9BC0D0E7FC3698947E3",
+   "artist": "The Offspring",
+   "title": "Half-Truism",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "EF7F0987AE8AFC69E24F63E688AD57DCFE53D18C",
+   "artist": "X (WaveGroup)",
+   "title": "Los Angeles",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "E206E178DAC43EA076F5D832C4BA685717591C0F",
+   "artist": "Gurney",
+   "title": "Graveyard Shift",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "619FA96CC648227B7B6A9AA564DB69A49392A310",
+   "artist": "Maxïmo Park",
+   "title": "Our Velocity",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "80F04F754805C247F4C9F64BD8A719F62885A80E",
+   "artist": "The Donnas",
+   "title": "What Do I Have to Do",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "8316888CA79C65F1815F36FC4BA98AA84E301957",
+   "artist": "Valient Thorr",
+   "title": "Fall Of Pangea",
+   "opens": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "hash": "707105B78F171949BB98183F55895C9D743833CE",
+   "artist": "Linkin Park",
+   "title": "Crawling",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "43C878E9D290F5EF7C488204AEBF5F01289278EE",
+   "artist": "Tenacious D",
+   "title": "The Metal",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "F8968873B096E823E3AE08F071BD46A42950181E",
+   "artist": "Zakk Wylde vs Public Enemy ft. Zakk Wylde",
+   "title": "Bring the Noise 20XX",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "8B14B49C51E2D4DB1C7BBE7EF19BD2571C10C0D5",
+   "artist": "Bang Camaro",
+   "title": "Push Push (Lady Lightning)",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "FC3B10D5AEA6329B1A5EDC40BB056B2CF211ED38",
+   "artist": "Krokus (WaveGroup)",
+   "title": "Ballroom Blitz",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "A291F0D2E296512904EE75B5C90B1EF58D8123DB",
+   "artist": "Spinal Tap (WaveGroup)",
+   "title": "Tonight I'm Gonna Rock You Tonight",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "D802151E3DDEEB5B003F70C291205F0ADCCC6003",
+   "artist": "The Edgar Winter Group (WaveGroup)",
+   "title": "Frankenstein",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "69C047D91AF0BE9B4940660C2F3EB98382DBA2C6",
+   "artist": "Avenged Sevenfold",
+   "title": "Hail to the King",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "1A0840CEB8D3819F0DBA383DD9E516726398878B",
+   "artist": "John Mayer",
+   "title": "No Such Thing",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "D59A1E90F6E36040ECE1631C57A57D0733CD95CB",
+   "artist": "Oliver Anthony",
+   "title": "Scornful Woman",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "34396A995B246375B4E958092ABE21337606E213",
+   "artist": "Thin Lizzy (WaveGroup)",
+   "title": "Bad Reputation",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "7523A67D4C51D61006E7D10D978FFBE75B817B00",
+   "artist": "Days Difference",
+   "title": "Radio Song",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "6E347BBED41538CA5776B98BD06FEE0A6BEB9680",
+   "artist": "Limp Bizkit",
+   "title": "My Generation",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "1A41D728A8666D71D10D66E058C971749E48F4E6",
+   "artist": "Steve Miller Band (WaveGroup)",
+   "title": "Jet Airliner",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "982F692C8633CB6F3DE0AC4C40DCB0A786326827",
+   "artist": "Bullet For My Valentine",
+   "title": "Hand Of Blood",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "C50FA75E3ED34F1EA1F0897404D6144FF22E9B67",
+   "artist": "Drist",
+   "title": "Arterial Black",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "576D3E438F4574C36BCBCFAA0F2C4BE2B1CB19E4",
+   "artist": "Iggy Pop and the Stooges (WaveGroup)",
+   "title": "Search and Destroy",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "FD42E32FD527D15B6AA812C7203950D885DE789A",
+   "artist": "Deftones",
+   "title": "Hole in the Earth",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "25CC208FE17A6984DA912B6DADE65753BA3D2353",
+   "artist": "Freezepop",
+   "title": "Get Ready 2 Rokk",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "8136CF9E871D5C45812A0F55848B88175565DB2F",
+   "artist": "Jane's Addiction",
+   "title": "Stop",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "D8ED1172AED4B65BFF4ED561AC59BFD67B54EF33",
+   "artist": "Judas Priest",
+   "title": "The Hellion/Electric Eye",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "DB28D98882729F21E674055BAE99A43604A0E967",
+   "artist": "Loathe",
+   "title": "Screaming",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "E1E52C2360E0C8070B2FB099C45503C9EA289EDA",
+   "artist": "Andraleia Buch",
+   "title": "Trippolette",
+   "opens": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "hash": "91C4CCF4E070F236B9E09FAA6B0CDF3F03555918",
+   "artist": "Joe Satriani",
+   "title": "Satch Boogie",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "5B2C39091958DA617449E18EEBE0AD053D4113C8",
+   "artist": "Monkey Steals The Peach",
+   "title": "Guitar Hero",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "76844EC9A9D40A8D05B97FE2AF6AE0DED11A4DDF",
+   "artist": "The Holloways",
+   "title": "Generator",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "C884507EF488D021CE9ECD402C21CC23733C798C",
+   "artist": "Atreyu",
+   "title": "Falling Down",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "206A0F9B271AF7A5587BF91C3652DFD7F0711C58",
+   "artist": "Bullet For My Valentine",
+   "title": "Fever",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "B67DB551FFF0A46E5980CAD01F92F736732D060D",
+   "artist": "Circa Survive",
+   "title": "Get Out",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "EFA2B55B9BC3E2ADC8DAF14BA7EDBF4886BCB455",
+   "artist": "Hail The Sun",
+   "title": "Doing The Same Thing And Expecting Different Results",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "D4443455D502BC4A32073A3EC49F12137C7285D3",
+   "artist": "PinkPantheress",
+   "title": "The Aisle",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "6BE9EBE23D705F40DE58F267E43F0786531D4573",
+   "artist": "Winger (WaveGroup)",
+   "title": "Seventeen",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "E4F7A55CDF318CC7195C7E1BE0DE80EF3C27ACB4",
+   "artist": "Europe",
+   "title": "Rock the Night",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "7FAC2BA1362B0AFD42E87912BE05925C00434B49",
+   "artist": "Hail the Sun",
+   "title": "There's Plenty of Fish in the Sea (Too Bad You're Not a Fish)",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "24C2B9C701CEC8C2AACEB8DBABE6BEB531477B5C",
+   "artist": "Kublai Khan TX",
+   "title": "Swan Song",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "242CEF876077E6BBCE04EB862FCC77F0C7D44860",
+   "artist": "Deftones",
+   "title": "7 Words",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "45CE271E55C0DA10AF93902CE9741EB0E00C8596",
+   "artist": "Her Words Kill",
+   "title": "Sir, This Is A Cutthroat Fashion",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "A0502CB78571D939009FF9E1A884B0B31E6F8638",
+   "artist": "Late 9",
+   "title": "Repeated Apology",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "F9E0A205D7E99ED3A073196010D73C6C7480A9F5",
+   "artist": "Bloc Party",
+   "title": "Helicopter",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "437BC3DFA74A4C3F42C5C9FCEC0228C8F85EC98A",
+   "artist": "Breaking Wheel",
+   "title": "One For the Road",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "89721A4F4EC0DC694F41915760C210654154C890",
+   "artist": "The Living End (WaveGroup)",
+   "title": "Carry Me Home",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "9F6725FE511D09EF548D73EDE7A93F8333A90584",
+   "artist": "Type O Negative",
+   "title": "I Don't Wanna Be Me",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "F4D61E5AEF9F202281A20392A496395AB8E23706",
+   "artist": "Deftones",
+   "title": "Bored",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "5D0DF50A7A62DFA4EFD32D0BE68FFC03E19C292D",
+   "artist": "Killswitch Engage",
+   "title": "This Fire",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "9CFEEED5D43B9E8311FED77D870D09D890DA945F",
+   "artist": "System of a Down",
+   "title": "Suite-Pee",
+   "opens": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "hash": "EC2E000F26A2101580866E13B054040671304752",
+   "artist": "Dear Maryanne",
+   "title": "This is Going Well",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "B49669513D6738E7EE4F868AC2FCE19EB3887096",
+   "artist": "Deftones",
+   "title": "Root",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "D01E61241C4A0613F12CDDF6B0B931FF66C75CE2",
+   "artist": "Limozeen",
+   "title": "Because, It's Midnite",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "AC43C8037A7135E1A50D780CD7719DC092C54B01",
+   "artist": "Radiohead",
+   "title": "Blow Out (Live)",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "0DEFBB6E9A6B20F53AC963C6E5D4A305F1BD1E90",
+   "artist": "Extreme (WaveGroup)",
+   "title": "Play With Me",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "950D037499AE6DE703244DF913C89762F6C379B1",
+   "artist": "Incubus",
+   "title": "Anna Molly",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "8F5185EF34B40CC1E814A71C3137D6AD55B98D9A",
+   "artist": "Suicidal Tendencies (WaveGroup)",
+   "title": "Institutionalized",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "32B25437399715F1487022AE53A9559D5B06562E",
+   "artist": "Daft Punk",
+   "title": "Touch (feat. Paul Williams)",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "1238D3E4BFCC0C2E4F7EB6D61B949A055FC5DD17",
+   "artist": "Deftones",
+   "title": "Swerve City",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "D75D0B33B2B7611D46299C9625C317D876E3D24E",
+   "artist": "Incubus",
+   "title": "New Skin",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "21ADC2DDA6D7FDB7F460A08E416772069D366EFF",
+   "artist": "Los Lobos",
+   "title": "La Bamba",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "D26F23A77E51ED0343651BF5102ACA57BBFACD6C",
+   "artist": "Black Tide",
+   "title": "Shockwave",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "01618EEC6B288B23ED9982AA1550EFD500169B20",
+   "artist": "Nirvana",
+   "title": "Breed",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "12ECD45EE2D82E92D5A244DAA88FF5AC6F122CA2",
+   "artist": "Shadows Fall",
+   "title": "The Light That Blinds",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "773DF3B96F94F94BC76599D64CC242E589C30AF6",
+   "artist": "blessthefall",
+   "title": "Hollow Bodies",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "F4EA676D57879790C9DA64CF8311010D5C83929B",
+   "artist": "Bullet For My Valentine",
+   "title": "Scream Aim Fire",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "65681EC2994A53A93CB71376C79B9AF68DEA9A57",
+   "artist": "I Met A Yeti",
+   "title": "Honey Bee",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "20AD772A036DD97B501048B5841CB1C57935641F",
+   "artist": "Dick Dale (WaveGroup)",
+   "title": "Misirlou",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "04FA225F047548E8010C2625275F7A5D5275E291",
+   "artist": "JPEGMAFIA & Danny Brown",
+   "title": "Lean Beef Patty [Overchart]",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "B43542EED770EA710257BC42F67E98A56BFA4D22",
+   "artist": "Radiohead",
+   "title": "Motion Picture Soundtrack",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "B8DBCBE730AB917F109AC4F5FDB036AF440F86F6",
+   "artist": "2hollis",
+   "title": "trauma [Overchart]",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "7CE596D44F029A85084F9D26F6665ECB3CB0FCE6",
+   "artist": "Bruno Mars",
+   "title": "Risk It All [Overchart]",
+   "opens": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "hash": "9F38E880077B67BC9A5475629D8E14C6F628B9A8",
+   "artist": "Danzig (WaveGroup)",
+   "title": "Mother (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "5AE252B30408A81B970A663EF7D684E57E10F32D",
+   "artist": "FreezePop",
+   "title": "Less Talk More Rokk (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "6BCAA1E76DEB58656C37A9318C7177E12CE4E187",
+   "artist": "Lamb of God (WaveGroup)",
+   "title": "Laid To Rest (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "2F96776C705859D6183C8101D730A3FD49B2FB88",
+   "artist": "Matthew Sweet (WaveGroup)",
+   "title": "Girlfriend (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "2B56DC013A15E47062B6C9E4084CB01E152EEA9A",
+   "artist": "New Radicals",
+   "title": "You Get What You Give",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "D13E4746770B5B9BEF30BF13BCA5635376E9463C",
+   "artist": "Strong Bad",
+   "title": "Trogdor (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "2A52BCC0B6125FB2B77EFE314FF1F71759AA6383",
+   "artist": "The Allman Brothers Band (WaveGroup)",
+   "title": "Jessica (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "7B236AF75D568BA6DABFC4527CAA9C1C1BCD8078",
+   "artist": "The Rolling Stones (WaveGroup)",
+   "title": "Can't You Hear Me Knockin' (Co-op)",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "F7C4FB06372C2165715072594E022361062D2AB5",
+   "artist": "Billie Eilish",
+   "title": "BIRDS OF A FEATHER",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "A65576658A1FA1EE6B336116644AA97271725760",
+   "artist": "Kanye West",
+   "title": "I Wonder",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "76B929708388B7BF8F53D0A79D9407580FA8DEFA",
+   "artist": "Nine Vicious Vault",
+   "title": "Somebody Loves U",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "2C7DBDDB39B41A75055EFE1249A1DCBB72831C6B",
+   "artist": "Drake",
+   "title": "Best I Ever Had",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "C9D309E99F3A4518BA2B967645C5B4621D81DAB2",
+   "artist": "Radiohead",
+   "title": "No Surprises",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "2EDB221749B91E31E4B73D1D7C111C249E7813E8",
+   "artist": "Uglyburger0",
+   "title": "Thursday Theme",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "8F06E812204E6C99BC8C8C2206F97E23C6EF7EA0",
+   "artist": "Drake, 21 Savage",
+   "title": "Privileged Rappers",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "0DB532E5DE594DC9B6EBD0A9B00E829522E7BF96",
+   "artist": "Nine Vicious",
+   "title": "U Fancy",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "C3EAD6E3B8475BC12A7C1D7578117413AEC269C8",
+   "artist": "Frank Ocean",
+   "title": "Lost",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "13A7A804B91AE6768B6543A4B6EDACE7C8102A4B",
+   "artist": "Playboi Carti",
+   "title": "2024",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "5AA2212DC6C0C8139B537CD879492D7041927EDF",
+   "artist": "Trippie Redd",
+   "title": "Love Scars 3",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "31729EA4116C7993FFEDDA82381AD126CF9E469D",
+   "artist": "Destroy Lonely",
+   "title": "NOSTYLIST",
+   "opens": {
+    "pack": "pack_01"
+   }
+  },
+  {
+   "hash": "8CFB79C4CAE740000F189190725EB62F132285BB",
+   "artist": "Wolfmother",
+   "title": "Dimension",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "EB12BCC35967014A2B5F9FFD26AD331F4071A14D",
+   "artist": "Deftones",
+   "title": "Risk",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "06BA951664EEB97DC5D9399C98BA08960ED0D401",
+   "artist": "XXXTENTACION, PnB Rock, Trippie Redd",
+   "title": "bad vibes forever (feat. PnB Rock & Trippie Redd)",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "9EE29E2C8FB664BC10718E3C20F05071D079813B",
+   "artist": "$uicideboy$",
+   "title": "Matte Black",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "0CFADB9856F28F5A03712A5136784F9EDD5DAB1A",
+   "artist": "Nine Vicious",
+   "title": "U Bad",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "97F9C51B11D77213EA07DC65EC4C593259A2E3B0",
+   "artist": "Violent Vira",
+   "title": "You're Not Gone, You're Just Dead",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "BA8249707C15AF64D3B61C5656746CAD267C5D9D",
+   "artist": "Limp Bizkit",
+   "title": "N 2 Gether Now (feat. Method Man)",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "14AAEAC9E50AA20E2365678BB4CE01F43667C324",
+   "artist": "Nine Vicious",
+   "title": "The End",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "9B96AE1C7E52BF4C6387830FECDA974AF10F6A3D",
+   "artist": "Basement",
+   "title": "Oversized",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "91156E13E9EE7CE5373C76DD3B7B9130B9051AFC",
+   "artist": "Mac DeMarco",
+   "title": "Preoccupied",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "FE3E2C7AF1A7EF5E0B70E3986B9F93FBA90F5F03",
+   "artist": "Bad Omens",
+   "title": "Like a Villain",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "B79E3624D32BC1DA527BC2DC7178E677DC491224",
+   "artist": "Destroy Lonely",
+   "title": "CADILLAC",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "CCCD4A1089F4AAA132D19359F06764171F25EBEC",
+   "artist": "Playboi Carti",
+   "title": "ILoveUIHateU",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "1F80CBA03618EF14E7C85BD1538D4672FAB95123",
+   "artist": "Billy Idol",
+   "title": "Mony Mony",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "18DC8200C4079099B41EE12299F2B916DF1CADD6",
+   "artist": "Drake & 21 Savage",
+   "title": "Jimmy Cooks (feat. 21 Savage)",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "4C6AF5C3D4CFA73548D4CDA7BDD3AE70EAA18A1A",
+   "artist": "Lil Darkie",
+   "title": "banana pie",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "CE4C33042661AA68E6E1559DFB93C4E7842F86E0",
+   "artist": "Nine Vicious Vault",
+   "title": "For Nothing",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "45ACBCB734A5F0711617D98F5048394FEFFE3B30",
+   "artist": "Playboi Carti",
+   "title": "Sky",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "C860F082F439B01455F2BEBC5A25E4F8224B7647",
+   "artist": "Destroy Lonely",
+   "title": "NEVEREVER",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "61FD2AE74F7F745695A5934986FF306371A6FA82",
+   "artist": "julie",
+   "title": "april's bloom",
+   "opens": {
+    "pack": "pack_02"
+   }
+  },
+  {
+   "hash": "B02B8E49CA2841E4802CD3CABB07383B6138FA3C",
+   "artist": "The Weeknd, Playboi Carti",
+   "title": "Timeless (feat Playboi Carti)",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "C89A02AE844806EF1C1ED076E930E83254CF8ABD",
+   "artist": "Asia (WaveGroup)",
+   "title": "Heat Of The Moment",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "B2810306D7E27530CA957863CC6E8EAED5D2027F",
+   "artist": "Kanye West",
+   "title": "Devil In a New Dress (feat. Rick Ross)",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "CE19055763C8DD7D823E6167325532CEBCC470FE",
+   "artist": "Playboi Carti",
+   "title": "ALL RED",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "B75DBA46B98859C2AA8EC7914EB56BBA27F5BEF8",
+   "artist": "Loathe\\\\Vincente Void",
+   "title": "I Let It in and It Took Everything...",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "0C02E38109387DB3D14316875BDC261A43EFEBF8",
+   "artist": "Oasis",
+   "title": "Some Might Say",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "04B1815053B4D5E80254260C75890776C81F6102",
+   "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+   "title": "Soy Bomb",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "A20DFDE1774D09146E5A5B6C164D4648A5626D1D",
+   "artist": "Playboi Carti, Skepta",
+   "title": "TOXIC (with Skepta)",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "D94A91BE7C7E4F451827A9635E59E856C51386BF",
+   "artist": "Klaxons",
+   "title": "Golden Skans",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "BF14DF45B27D72390CECE78DE8BE74F9B43A27D4",
+   "artist": "Trippie Redd",
+   "title": "Topanga",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "F6AA36C40D7006A31A69D21591C14C370B231EC4",
+   "artist": "$uicideboy$",
+   "title": "Genesis",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "205C04BB05A8A190E7665EF3B63DDC76DFDD9BAD",
+   "artist": "Destroy Lonely, Lil Uzi Vert",
+   "title": "LOVE HURTS (with Lil Uzi Vert)",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "0D3F5401AD46921960F61302D6637530129D75C3",
+   "artist": "Thornhill",
+   "title": "Mercia",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "7C8FED834D226E8216DC6E7087AAAB35190AB033",
+   "artist": "Deftones",
+   "title": "Hearts/Wires",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "9582EAC4949F9EA327161B1139D4E9F38BF2003D",
+   "artist": "Paramore",
+   "title": "Crushcrushcrush",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "367EBE3052053F8FA652DF2C3DCFC46EBE861D0F",
+   "artist": "311",
+   "title": "Amber",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "363165FDC79042A0D46866B830962E738AF0C24B",
+   "artist": "Stone Temple Pilots",
+   "title": "Big Empty",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "F7B7FBCCCA2E3F7641DF446D1FD97D037307F150",
+   "artist": "The Go Go's (WaveGroup)",
+   "title": "We Got the Beat",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "86C09C964092A502C902C79CEF99317AC834089B",
+   "artist": "Drake",
+   "title": "Family Matters",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "9A506CD9EE9933488EF092A0F92BEAAF67614398",
+   "artist": "Hail The Sun",
+   "title": "Relax/Divide",
+   "opens": {
+    "pack": "pack_03"
+   }
+  },
+  {
+   "hash": "5D0552A56CF816A851E74189B14BF7742ADDC4D6",
+   "artist": "Drake, 21 Savage",
+   "title": "Spin Bout U",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "808479291B2DBF8721FF0641BC82BDDC8C0C44FA",
+   "artist": "Nirvana (WaveGroup)",
+   "title": "Heart-Shaped Box",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "1F27B5C3F43714BF9B3FF273B20A07CE26D40F9B",
+   "artist": "Drake, SZA",
+   "title": "Slime You Out (feat. SZA)",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "75F8B73BF22C4336AEE8C423B78DFADCED73B9D3",
+   "artist": "Limp Bizkit",
+   "title": "Out of Style",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "313F5F62B086AE7C05A3A9BE492ED3F574AA7C58",
+   "artist": "Audioslave",
+   "title": "Like A Stone",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "1103EAA0F6F11023CD6457D521914CEA897E961B",
+   "artist": "Mademoiselle K",
+   "title": "Ça Me Vexe",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "C52C88AA7C2FBD1F88558561FD16F9C9EF92F34B",
+   "artist": "The Slip",
+   "title": "Even Rats",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "B9BEC5361F14496F8B068BD78081C4FA08ADD372",
+   "artist": "Freezepop",
+   "title": "I Am Not Your Gameboy",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "E4785242DDBFE5F027F119F9CBED17683763A84C",
+   "artist": "Steve Lacy",
+   "title": "Dark Red",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "F9E8A7FBA3C6070C59D6B60A8C27269785FE857C",
+   "artist": "Deftones",
+   "title": "Beware",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "7CAA2BEA93CF63E2BC8260D8ACA36818E8B40FB7",
+   "artist": "Staind",
+   "title": "Warm Safe Place",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "F9DE5D9B7AE9E5D8DA0A49FDB3846738CFED41F1",
+   "artist": "Fried By Fluoride",
+   "title": "The Love I Lost",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "95BAE0C8272FDEE47F0126057ECFE65E79C5A385",
+   "artist": "Pereza",
+   "title": "Estrella Polar",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "F3DFA0965DEC52E4E5024972469158EFEBA1ADC1",
+   "artist": "The Weeknd, Playboi Carti, Madonna",
+   "title": "Popular (with Playboi Carti & Madonna) - From The Idol Vol. 1 (Music from the HBO Original Series)",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "90573DA0AA1A37191087D69BCA3EB92D63ED2BBF",
+   "artist": "The Doobie Brothers",
+   "title": "China Grove",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "DC810215E4B2767F4CA7B0ED21834CDBCF89BA9E",
+   "artist": "Deftones",
+   "title": "MX",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "9DDD60C2BE04D40C6368FD729CD52C5BFF6601DF",
+   "artist": "Incubus",
+   "title": "Talk Shows on Mute",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "653C42B20AC9DA51058C8AE34965B265A56BD745",
+   "artist": "Superheaven",
+   "title": "Poor Aileen",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "673A385E6DC255A6DCF898BB2957EBF1B5E7F060",
+   "artist": "Jamiroquai",
+   "title": "Virtual Insanity",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "4AE911B4D552A26D4D2675013701C6347A738330",
+   "artist": "Soul Blind",
+   "title": "Dyno",
+   "opens": {
+    "pack": "pack_04"
+   }
+  },
+  {
+   "hash": "5BD372EB299CFA016A893B9E2369726AE8E81A59",
+   "artist": "Hoobastank",
+   "title": "The Reason",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "AE5E1AAF1187A0FB80B1F3992A2DD4065D668A13",
+   "artist": "Linkin Park",
+   "title": "What I've Done",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "ECEDA91754E07E45B426B7389DF5CB23BC27FF9E",
+   "artist": "Creed",
+   "title": "One Last Breath",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "6DDD82E8619E4A980A194C9C61619D6F6AD16540",
+   "artist": "Sportfreunde Stiller",
+   "title": "'54, '74, '90, 2010",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "56BE51C9F0A083A1EE3509472BE30896FF514798",
+   "artist": "White Zombie (WaveGroup)",
+   "title": "Thunder Kiss 65",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "354F0A8654AB62A19872CBD60CD03FEA1688F858",
+   "artist": "Deftones",
+   "title": "Error",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "EA758182D6E9EDF7A5229F7F50C18FAE644CDA35",
+   "artist": "Nine Vicious",
+   "title": "Clock It",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "1D1329053F402957D6C3E6CB2DFA32EB9EFC1855",
+   "artist": "Destroy Lonely",
+   "title": "TURNINUP",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "4B30BF8EA938C7F8F119179727D9E77FB8BDAEE7",
+   "artist": "Title Fight",
+   "title": "In-Between",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "D76A41A6F5B3C5220518B14D58A689968C611F39",
+   "artist": "Mac Miller",
+   "title": "Dang! (feat. Anderson .Paak)",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "AB5A1C670619322E0B9F472BFB2E5A932C465EA7",
+   "artist": "That Handsome Devil",
+   "title": "Elephant Bones",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "C955E655E5ACA994AF23BC1542646CC56BDEFE11",
+   "artist": "Cheap Trick (WaveGroup)",
+   "title": "Surrender",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "DAE24CB324925189812C73990465D36D8637A50F",
+   "artist": "No Doubt",
+   "title": "Spiderwebs",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "AC5174963C556BC5663918ED8D8E00B1E5C66F6F",
+   "artist": "Aerosmith (WaveGroup)",
+   "title": "Last Child",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "FE6640542155D8CA9D0D1A7A507767FE851000BA",
+   "artist": "Fall Out Boy",
+   "title": "The Take Over, The Break's Over",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "FD874C8393EB741485E43FA5B27DA14B70C6AB18",
+   "artist": "Megasus",
+   "title": "Red Lottery",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "5E9830455142061F4631FD162419AA670C46E6B2",
+   "artist": "Drake",
+   "title": "Mob Ties",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "43D9E576B3CC15A66662716913B5F6B269292C43",
+   "artist": "The Bags",
+   "title": "Caveman Rejoice",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "6BA5720E0F4207E31C30120945A760522AC125A5",
+   "artist": "The Acro-brats",
+   "title": "Laughtrack",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "A910D3F9FDF3E4CAA5060E57200F7D3024161C18",
+   "artist": "The Strokes",
+   "title": "Reptilia",
+   "opens": {
+    "pack": "pack_05"
+   }
+  },
+  {
+   "hash": "E1EBAA591500B6989D96740185A89CE22390492A",
+   "artist": "Bruno Mars",
+   "title": "Locked Out Of Heaven",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "6AAA4EEAF244E8E3F7FC6DD30A0700DBAEFC73CD",
+   "artist": "Warrant (WaveGroup)",
+   "title": "Cherry Pie",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "2E22C453778B128A2B80D79F89FC7F8775204848",
+   "artist": "Linkin Park",
+   "title": "One Step Closer",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "95B866E6329B2FD351A2F81F108C97DB197E9F5C",
+   "artist": "Scorpions (WaveGroup)",
+   "title": "No One Like You",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "5F818230A814FB16B0F99145DC3886D3C8F54B85",
+   "artist": "Deftones",
+   "title": "CMND/CTRL",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "6F186413772A2A380B552D7C7254AD0D4F4B6956",
+   "artist": "Linkin Park",
+   "title": "The Emptiness Machine",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "5EDD6502CA5A8AE1838B31F20767B54A6C2B226A",
+   "artist": "Mac DeMarco",
+   "title": "Chamber Of Reflection",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "40967E0837E9E4962DB5A1C64B26F53B85955AA9",
+   "artist": "The Bee Gees",
+   "title": "Stayin' Alive",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "B89B990D2C5479573AFACC7E53C119E0FEAD0751",
+   "artist": "Pearl Jam (WaveGroup)",
+   "title": "Life Wasted",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "0C7F0DC3B3CC9BF85A79BEDF137556DAC34E747C",
+   "artist": "Sublime",
+   "title": "Santeria",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "8CD1D7CF75D40573EEE2390A7144703B3EA5FED2",
+   "artist": "Deftones",
+   "title": "Fist",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "295FF174567DFB9A7D0658DE81042890EE28BF18",
+   "artist": "Modern Color",
+   "title": "On & Off",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "8899874257900796895960E9913AA4B97DB265A8",
+   "artist": "Drake",
+   "title": "Nice For What",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "E0307AE6A637F61E5A3912AB0F64AFCEC5D11EF6",
+   "artist": "The Model Sons",
+   "title": "Story of My Love",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "CBC9D9A0D26E7C50C6E30A7BA0264F31504EF735",
+   "artist": "Made in Mexico",
+   "title": "Yes We Can",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "7147B4139E0C911389026E137CD167D184D54411",
+   "artist": "Oingo Boingo (WaveGroup)",
+   "title": "Only A Lad",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "4C883E3D4AC7CC093682DE9436DF2CA261CE59F5",
+   "artist": "Deftones",
+   "title": "Rivière",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "2810914C4352AAF8F64212C3A7E0390FFA511C1B",
+   "artist": "Limp Bizkit",
+   "title": "Hot Dog",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "761C500F3BE921583D0D3B45EF6559A6277DB387",
+   "artist": "Deep Purple (WaveGroup)",
+   "title": "Hush",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "90D1A99D655E08ED0D9FC1CE8AA83A560524D6E9",
+   "artist": "KISS (WaveGroup)",
+   "title": "Rock & Roll All Nite",
+   "opens": {
+    "pack": "pack_06"
+   }
+  },
+  {
+   "hash": "98832D1005DBBA3FF6D9D6B75E553FE16918939A",
+   "artist": "Blue Oyster Cult (WaveGroup)",
+   "title": "Godzilla",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "22BD25AE91CCFF168737FAF656C391CC7D1E978C",
+   "artist": "Deftones",
+   "title": "Leathers",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "C9038891462A279D9124559AF963A0BBDA419909",
+   "artist": "Maroon 5",
+   "title": "Sunday Morning",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "039B055109EB78BC0A9C55A0572C52F8AB3E4C1D",
+   "artist": "Steve Lacy",
+   "title": "nothing",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "9DB1B9E4B3E8E37E1263E9B447F0E7E576320D28",
+   "artist": "Superheaven",
+   "title": "No One's Deserving",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "E3F2CBC568DC96CBE9CD887FEB38BA83D8B47466",
+   "artist": "Boston",
+   "title": "Rock and Roll Band",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "68D3B4E121AA6EAF8A9044518F56E2B9AAF1CE48",
+   "artist": "Matthew Sweet (WaveGroup)",
+   "title": "Girlfriend",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "1E3BD127772370758B560E1B9960E23B47F1789D",
+   "artist": "Title Fight",
+   "title": "Where Am I?",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "A111848DE37FC33EFF24A2E84778C4F6EC971F07",
+   "artist": "Faster Pussycat (WaveGroup)",
+   "title": "Bathroom Wall",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "A29976E777BEE9BDB7B49D637205946F2103434D",
+   "artist": "Phoenix",
+   "title": "Napoleon Says",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "C9D547E01D8F2D807F4213D20A1CBAB804BC26DD",
+   "artist": "Danzig (WaveGroup)",
+   "title": "Mother",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "873CD8E7FD561060BFB9DE2B75C46711D3010DB0",
+   "artist": "TOOL",
+   "title": "H.",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "5831D72A8F5906EE08F52CC3AAE2CA706DF3C424",
+   "artist": "Jimi Hendrix (WaveGroup)",
+   "title": "Spanish Castle Magic",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "D00111C44232FDEFFA5DC9ABFE1A206D5B10DFC9",
+   "artist": "Pierce The Veil",
+   "title": "Pass The Nirvana",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "3DF8B83A4CB94D5665A6A1F8D9BEB0FB5EB65779",
+   "artist": "Beatsteaks",
+   "title": "Monster",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "9F098425AD5794E526AC5D6F0BA36112AF54D688",
+   "artist": "Kings of Leon",
+   "title": "On Call",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "3B805A0A027D385093726BE727F9FE2728CFCEFB",
+   "artist": "TRSH",
+   "title": "Dad Rock",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "C1A061FC222AD4C9A5AF7372EA69EEBA3C07AFFE",
+   "artist": "julie",
+   "title": "daisy pusher",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "676E155C13ABF4DD3F5DEF60CD27A7D3F9E7417F",
+   "artist": "MF DOOM",
+   "title": "Rapp Snitch Knishes",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "24FA52991634424BD0914E47D242ECC023BE1CA5",
+   "artist": "Drake",
+   "title": "Janice STFU",
+   "opens": {
+    "pack": "pack_07"
+   }
+  },
+  {
+   "hash": "673A95927FAD0ABC48089CF66D01198FAB7E7306",
+   "artist": "Megadeth (WaveGroup)",
+   "title": "Symphony Of Destruction",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "3126D987ECE9C7678490F5AE82816B6A2910A355",
+   "artist": "Staind",
+   "title": "Take It",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "54C93623D39348CA08ABFDD0BFAA0AA3C78363AC",
+   "artist": "Hum",
+   "title": "Stars",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "329FD360E548097DB57352865EA0DA4E25EEBE90",
+   "artist": "Iron Maiden (WaveGroup)",
+   "title": "Wrathchild",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "06DFB3EAFD90C24286F2CD970125FF492274B9CA",
+   "artist": "Circa Survive",
+   "title": "Act Appalled",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "421ED76654C6375872E9B1ECB4D26F38A1EC7D66",
+   "artist": "The Police (WaveGroup)",
+   "title": "Message In A Bottle",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "0C4EB5D11B6FE871264ED1B697A5F744573815A0",
+   "artist": "Weezer",
+   "title": "Everybody Get Dangerous",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "A74CB3F206FF45282C865E5F77352EF03FCCC1B7",
+   "artist": "Nine Vicious Vault",
+   "title": "Shawty Trim",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "2E5EFC4E3162BEA7590C4CED0F02E216C3DB842F",
+   "artist": "Sublime",
+   "title": "Smoke Two Joints (The Toyes cover)",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "546293AE39986CB13511033BAB735DF365E36AD0",
+   "artist": ".38 Special (WaveGroup)",
+   "title": "Hold On Loosely",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "F4434AB120EDD55E5840FA9DA144331E75FFF8EC",
+   "artist": "Deftones",
+   "title": "Gore",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "9631E92F9D9D94D1ED1C64E958417B0A34AE83D9",
+   "artist": "Kelly Clarkson",
+   "title": "Since U Been Gone",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "9D718FB10B2004BCCBAD207BDFB938DE6148DDF3",
+   "artist": "Die Happy",
+   "title": "Wanna Be Your Girl",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "F195F4133B25A0FAA650BB9E43AFF22991D47E54",
+   "artist": "Loathe",
+   "title": "Loathe",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "93216E7E35AA348BA93292B79BF8CE9C92AEF97A",
+   "artist": "ZZ Top (WaveGroup)",
+   "title": "La Grange",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "9B83392921D0B16F54FB7E30745F61DD421D939E",
+   "artist": "Deftones",
+   "title": "Battle-axe",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "1BB1D87645D82A21BA890EB0276BDF2F1071C952",
+   "artist": "Ounce of Self",
+   "title": "Drink Up",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "6A33C440C1D048C89F01F17FDCE88A72742DD65E",
+   "artist": "Daughtry featuring Slash",
+   "title": "What I Want",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "73D50E9BD64585DFB05BBE326CC3A8B7461F1E99",
+   "artist": "Nova Charisma",
+   "title": "Hoxton",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "5EE44304C7CA203FE61E3878AC68F9B1EA1E4EB6",
+   "artist": "White Lion (WaveGroup)",
+   "title": "Radar Love",
+   "opens": {
+    "pack": "pack_08"
+   }
+  },
+  {
+   "hash": "AA350E01C975981713C4247976A293D60B63C655",
+   "artist": "I Met a Yeti",
+   "title": "Cthuwu (ft. Deviin)",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "0ABEAC8668BFB9366E34B2D8AFFB75095E64B358",
+   "artist": "Stevie Ray Vaughan",
+   "title": "Pride & Joy",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "C448C9CC5C38B238C14ABF9B288F0C40A3FEF6BC",
+   "artist": "Eagles",
+   "title": "Hotel California",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "19DB7E7D22C0FE3A3DC99E7789FC9F9A337E844A",
+   "artist": "Shaimus",
+   "title": "All of This",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "5F112F41FF65D23DDCD9287F4EAAF8D7FF621BA6",
+   "artist": "Kiss (WaveGroup)",
+   "title": "Strutter",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "DB0D29638675615EA20877E221410D36130BCFB9",
+   "artist": "Santana (WaveGroup)",
+   "title": "Black Magic Woman",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "50E6E6CEA10C7BF2E66110D3BEE48EFBB0790495",
+   "artist": "12 Stones",
+   "title": "Adrenaline",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "2530AB9EE8E37963C8395490644E62464940CD62",
+   "artist": "Lynyrd Skynyrd (WaveGroup)",
+   "title": "I Know A Little",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "C613779BBE2820E2F993E91EEBFCF17A9E8DD862",
+   "artist": "Deftones",
+   "title": "Moana",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "F8A1E275FF9656EC191F43B41B08E22C9D342048",
+   "artist": "julie",
+   "title": "flutter",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "323FD9E879EAD739ADE4C0B705219748BE48258D",
+   "artist": "Bullet For My Valentine",
+   "title": "All These Things I Hate (Revolve Around Me)",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "7E802025DA5559904577CFC3005E8E23F7E66B99",
+   "artist": "Deftones",
+   "title": "Urantia",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "443F34786EE482BDFC9756C9D8EB0F00CA4DD8ED",
+   "artist": "Anthrax (WaveGroup)",
+   "title": "Caught In A Mosh",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "9C30EEEF781400436B7A0F99E6B2C103C69EA575",
+   "artist": "The Darkness",
+   "title": "I Believe in a Thing Called Love",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "BB8D1AFB11BA7CF33AEB93D61F25CA94594E3DB2",
+   "artist": "Dead Kennedys (WaveGroup)",
+   "title": "Police Truck",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "C6339DF63FFD279907C69CB26F16F17BDB90978B",
+   "artist": "Pierce the Veil",
+   "title": "Falling Asleep on a Stranger",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "E440D775459FED0FDD53E601CE7D3308F37D9AB6",
+   "artist": "Saosin",
+   "title": "Seven Years",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "9EE80BBD136E7DFD614088D074CEE041E5F93B20",
+   "artist": "Drake",
+   "title": "Stories About My Brother",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "E19AD634277B86FDF731D65A1C9D7153341E7088",
+   "artist": "Chevelle",
+   "title": "Vitamin R (Leading Us Along)",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "3A2E04EB92B5DB72EDEA4FDA63D9F7EFDA1BFBBF",
+   "artist": "Foo Fighters",
+   "title": "All My Life",
+   "opens": {
+    "pack": "pack_09"
+   }
+  },
+  {
+   "hash": "E46B01DAC2279914E47942C9B5745F254434FDA3",
+   "artist": "The Dandy Warhols",
+   "title": "Bohemian Like You",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "D02427E2A59F1BE3E3326618EA29E21FACCC2A3E",
+   "artist": "Daft Punk",
+   "title": "Voyager",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "293D9CAF3B8694125D80EB873B843CB181959602",
+   "artist": "Vagiant",
+   "title": "FTK",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "2C68EF9E12E5362429CE0566D36C9FF4BACC5331",
+   "artist": "Wolfmother (WaveGroup)",
+   "title": "Woman",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "26661DECD6930908C96FCDB515783540DB501149",
+   "artist": "Drist",
+   "title": "Decontrol",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "FD11B32AD69F7F9F1588991E5E04346277BE28C7",
+   "artist": "Foo Fighters vs Beastie Boys",
+   "title": "Monkey Wrench vs Sabotage",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "4CA03D05BC44835A367DE452F4FFB4C63F72033F",
+   "artist": "Anthrax (WaveGroup)",
+   "title": "Madhouse",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "117327F827C222B6E38299EC1B06B937C3D42EF4",
+   "artist": "Deftones",
+   "title": "Knife Prty",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "4052CC7C6EA81237BF8B4B48B8250D5358F4C30E",
+   "artist": "The Sword (WaveGroup)",
+   "title": "Freya",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "A93F8857FC68958CFE9A7CA2229B49A70B44F713",
+   "artist": "Foo Fighters (WaveGroup)",
+   "title": "Monkey Wrench",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "37B3FD6726E7E1D2A7A237700BDC453895D6ADFC",
+   "artist": "Velvet Revolver",
+   "title": "Slither",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "910309862F5003307D641474020383ACF9F25C77",
+   "artist": "Circa Survive",
+   "title": "Holding Someone's Hair Back",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "3B7ABA494051B4545B3E4A42B1D01E7D6AE9603A",
+   "artist": "Noble Rot",
+   "title": "Kicked To The Curb",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "174BA7153B9F4B3281982D67787E9E13326BB89E",
+   "artist": "The Hellp",
+   "title": "Go Somewhere",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "49EBA70297434FB1A26712088A392EB584F1F123",
+   "artist": "Ozzy Osbourne",
+   "title": "I Don't Wanna Stop",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "AE3668BE6AA042F503952F44BB684128EA4B4265",
+   "artist": "Yellowcard",
+   "title": "Lights and Sounds",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "C606F80E7CF290CA4622FADB1F7E24979A64B991",
+   "artist": "Deftones",
+   "title": "Radiant City",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "00532E19C7F2286594F842E221FD164AABEF7E4E",
+   "artist": "Ratt (WaveGroup)",
+   "title": "Round And Round",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "73C587FDD6706AEE97C3889A46240D1D2F73248E",
+   "artist": "The Plot In You",
+   "title": "FEEL NOTHING",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "3FC918643FC2E8FDFCB6CD24B6E973681F63BE62",
+   "artist": "Brian Kahanek",
+   "title": "Gemini",
+   "opens": {
+    "pack": "pack_10"
+   }
+  },
+  {
+   "hash": "359278E733FF6ECE8D2D6311897B6932E23E64EC",
+   "artist": "The Bravery",
+   "title": "Unconditional",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "D83E58221B1695D5A0EF90C4B9213BBEE5903972",
+   "artist": "Twisted Sister",
+   "title": "I Wanna Rock",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "71A4878C328E65FE3BF439482381DE288C13A31A",
+   "artist": "Motorhead",
+   "title": "Ace of Spades vs Groundhog",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "ED0BB2849F65D260D72DC3D247C99CA8CB4D7312",
+   "artist": "Title Fight",
+   "title": "Crescent-Shaped Depression",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "E26D4AEB253A2B26DACCF37BBFF3CF31660A8EF5",
+   "artist": "Heart (WaveGroup)",
+   "title": "Crazy on You",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "29B287ED5D984300D757553F6BEA77903803E343",
+   "artist": "System Of A Down",
+   "title": "Sugar",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "606F52A7D630F72388141FABDE6EB363AD537D45",
+   "artist": "Hail The Sun",
+   "title": "Will They Blame Me If You Go Disappearing?",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "D12E0471041F82A0420E708AD4A792C0988A5397",
+   "artist": "Jimmy Eat World",
+   "title": "The Middle",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "FDABE66A1A97CCC0077477B63E10AA99E95005F8",
+   "artist": "Alexisonfire",
+   "title": "Boiled Frogs",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "F4D59D79C537406A589B80B58478D86D1487A76C",
+   "artist": "Avenged Sevenfold",
+   "title": "This Means War",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "DB9BF18B372D0938FCCB16144E445CE90D3C09F1",
+   "artist": "Playboi Carti",
+   "title": "Location",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "2F223DFCD974EF7F5DE3626B2B69EE54F8EF9D23",
+   "artist": "Alien Ant Farm",
+   "title": "Smooth Criminal",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "C96A30832B2B34F030BDD5B8920F6F9DE4CCE761",
+   "artist": "Lil Uzi Vert Feat. BABYMETAL",
+   "title": "The End",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "F940A24DAB188F889F22F34B11AEA23451A6C763",
+   "artist": "Dance Gavin Dance",
+   "title": "We Own the Night",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "86597FC74D14B5AC827B888DF5ADCB05DD51476D",
+   "artist": "Sweet Sweeper Social Club vs Beastie Boys",
+   "title": "Fight! Smash! Win! vs Intergalactic",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "CE01EAFAA7326DE869D279132E650FAD68C4532F",
+   "artist": "Avenged Sevenfold",
+   "title": "Lost It All",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "CBE9A6B2D40E1E6F2C53D713EF08BCE3C2A30A1D",
+   "artist": "Iron Maiden (WaveGroup)",
+   "title": "The Trooper",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "8CBBD442909750B70EA1B27AE1BB8E026CC50D19",
+   "artist": "Stray Cats (WaveGroup)",
+   "title": "Rock This Town",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "A8EE1F346CF7448147A40191A9E7F9BD342EEF6C",
+   "artist": "Kublai Khan TX",
+   "title": "Self-Destruct",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "5A3AA434BD32E639DED28F0353DD6FD0CC049CF4",
+   "artist": "Reverend Horton Heat (WaveGroup)",
+   "title": "Psychobilly Freakout",
+   "opens": {
+    "pack": "pack_11"
+   }
+  },
+  {
+   "hash": "62F1E612A9B7796903F6C4EDF2A3AF0289CF5786",
+   "artist": "Lynyrd Skynyrd",
+   "title": "Sweet Home Alabama (Live)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "95922129B07ED888542F9D91D26CCDF18AAD84B1",
+   "artist": "The Pretenders (WaveGroup)",
+   "title": "Tattooed Love Boys",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "BC48D70B9D38F14BAADF9AA8A5425B08854FFCDD",
+   "artist": "Deftones",
+   "title": "infinite source",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "C363B0A6A49D3165803796A1E6AED48BD473421D",
+   "artist": "Rhianna vs The Killers",
+   "title": "Disturbia vs Somebody Told Me",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "AA57C8E30A17B7401A7B71FE698CA14E7CD470D2",
+   "artist": "Deftones",
+   "title": "Birthmark",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "3F4591D7DD01A63B0ABCA65B56F0376CA2F5D360",
+   "artist": "Dethklok",
+   "title": "Thunderhorse",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "D4406ADF80BD27297D6F533872C8EE0D8258B803",
+   "artist": "Thornhill",
+   "title": "Lily & The Moon",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "FB466BB6ED12DA3031344659B399B0E6240ED455",
+   "artist": "I Met a Yeti",
+   "title": "Cherry Blossom (feat. Andy Cizek)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "812720529F92492208F5446F389C3A1B1B518F3B",
+   "artist": "Bad Omens",
+   "title": "Dethrone",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "9FE31E4043C7117B3F8D3FB250F99281D29A60C8",
+   "artist": "Deftones",
+   "title": "Adrenaline (FA)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "9D3EF191E60EBE61A703D62953F3137FF8135FE0",
+   "artist": "Limp Bizkit",
+   "title": "Rollin' (Urban Air Raid Vehicle)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "6F84B939980899D3E674A52BB06A5EA49FF29C16",
+   "artist": "Artillery",
+   "title": "The Breaking Wheel",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "7D9BC0D341D77B458F7930644E84FF9F7162DDCB",
+   "artist": "Red Hot Chili Peppers",
+   "title": "Knock Me Down",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "B902B0EC7BC56B51B5A43E5AEB11F13CF3EFFAAB",
+   "artist": "Strong Bad",
+   "title": "Trogdor",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "060B1DEBCEFD50EE08612514986039111C0D9B10",
+   "artist": "Endeverafter",
+   "title": "I Wanna Be Your Man",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "B89C28765BBE51A5BFC5641AF2C2089F9A577EE6",
+   "artist": "All That Remains",
+   "title": "Six",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "88402ADB4CA7F28981E0572A4C423F71D3C086D3",
+   "artist": "PSYCHO-FRAME",
+   "title": "BLACK_WAVE II (ft. Moodring)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "9577191DC460BBDC7F8DF31A3ACF374ACF0B3EB6",
+   "artist": "Steve Lacy (Lucky Remix)",
+   "title": "Oh Yeah?",
+   "opens": {
+    "pack": "pack_12"
+   }
+  },
+  {
+   "hash": "3D94CC62D33ADB683DB647466407C81807B5CD59",
+   "artist": "Lucy Bedroque",
+   "title": "2010 Justin Bieber (Overchart)",
+   "opens": {
+    "pack": "pack_12"
+   }
+  }
+ ]
+}

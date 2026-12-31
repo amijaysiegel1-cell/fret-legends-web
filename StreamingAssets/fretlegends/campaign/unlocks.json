@@ -1,0 +1,1341 @@
+{
+ "version": 1,
+ "note": "Every unlock: id, name, category, placeholder (what stands in until the real item is made) and source: gig (finished), gig+bonus (bonus goal 0 or 1), gig+minDifficulty (special item), shop+venue (price, sold once that venue is reached), choice+option, ending (any/free/signed) or venueGold (5 stars on every song of that venue; songs marked overchart in setlist.json are left out). Choice items you missed are sold in the shop after the ending.",
+ "unlocks": [
+  {
+   "id": "band_bass",
+   "name": "Dee Moss joins on bass",
+   "category": "bandmate",
+   "placeholder": "session bassist model, plain",
+   "source": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "id": "band_drums",
+   "name": "Pike Okafor joins on drums",
+   "category": "bandmate",
+   "placeholder": "session drummer model, plain",
+   "source": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "id": "gtr_pawnshop",
+   "name": "Pawnshop Six-String",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "id": "gtr_junker",
+   "name": "Sunburst Junker",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "id": "gtr_marrow",
+   "name": "Marrow House Axe",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "marrow_4",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "fb_worn",
+   "name": "Worn Rosewood",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "id": "fb_bone",
+   "name": "Bone Inlay",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "gig": "marrow_3",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "fb_scorched",
+   "name": "Scorched Maple",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "id": "cl_flannel",
+   "name": "Flannel Shirt",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "id": "cl_beanie",
+   "name": "Knit Beanie",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cl_bandtee",
+   "name": "Faded Band Tee",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_1",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "cl_jeans",
+   "name": "Ripped Jeans",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_2",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cl_hoodie",
+   "name": "Thrift Hoodie",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "cl_leather",
+   "name": "Cracked Leather Jacket",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "id": "cl_boots",
+   "name": "Combat Boots",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "gig": "marrow_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cl_wallet",
+   "name": "Chain Wallet",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "shop": 120,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "cl_vest",
+   "name": "Patched Denim Vest",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "shop": 180,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "cl_bandana",
+   "name": "Red Bandana",
+   "category": "clothes",
+   "placeholder": "gray box: clothes",
+   "source": {
+    "shop": 90,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "hard_marrow",
+   "name": "Bar Tab Pick",
+   "category": "special",
+   "placeholder": "pick prop",
+   "source": {
+    "gig": "marrow_4",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "hard_marrow2",
+   "name": "Stool Leg Drumsticks",
+   "category": "special",
+   "placeholder": "drumstick prop",
+   "source": {
+    "gig": "marrow_2",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "band_vocals",
+   "name": "Your singer joins",
+   "category": "bandmate",
+   "placeholder": "session singer model, plain",
+   "source": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "id": "logo_maker",
+   "name": "Band Logo Maker",
+   "category": "feature",
+   "placeholder": "logo editor screen (later)",
+   "source": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "id": "fp_skull",
+   "name": "Skull Face Paint",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "gig": "cold_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "fp_stripe",
+   "name": "War Stripe",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "gig": "cold_1",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "fp_smear",
+   "name": "Mascara Smear",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "gig": "cold_2",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "fp_frost",
+   "name": "Freezer Frost",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "id": "fp_rust",
+   "name": "Rust Mask",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "shop": 260,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "fp_tally",
+   "name": "Tally Marks",
+   "category": "facepaint",
+   "placeholder": "gray box: facepaint",
+   "source": {
+    "shop": 220,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "gp_bone_knobs",
+   "name": "Bone Knobs",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "gig": "cold_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "gp_bone_nut",
+   "name": "Bone Nut and Saddle",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "gig": "cold_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "gp_bone_inlays",
+   "name": "Knuckle Inlays",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "shop": 300,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "gp_rust_bridge",
+   "name": "Rusted Bridge",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "gig": "cold_3",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "gp_rust_plate",
+   "name": "Rust Pickguard",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "gig": "cold_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "gp_rust_tuners",
+   "name": "Rusted Tuners",
+   "category": "guitarpart",
+   "placeholder": "gray box: guitarpart",
+   "source": {
+    "shop": 280,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "ns_skull",
+   "name": "Skull Notes",
+   "category": "noteshape",
+   "placeholder": "gray box: noteshape",
+   "source": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "id": "ns_bolt",
+   "name": "Bolt Notes",
+   "category": "noteshape",
+   "placeholder": "gray box: noteshape",
+   "source": {
+    "gig": "cold_4",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "ns_tooth",
+   "name": "Tooth Notes",
+   "category": "noteshape",
+   "placeholder": "gray box: noteshape",
+   "source": {
+    "shop": 350,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "ns_cleaver",
+   "name": "Cleaver Notes",
+   "category": "noteshape",
+   "placeholder": "gray box: noteshape",
+   "source": {
+    "shop": 400,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "gtr_gravetax",
+   "name": "Grave Tax's Coffin Guitar",
+   "category": "guitar",
+   "placeholder": "rival guitar prop",
+   "source": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "id": "hard_cold",
+   "name": "Meat Hook Strap",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "cold_4",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "hard_cold2",
+   "name": "Frozen Pick",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "cold_1",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "tt_rose",
+   "name": "Thorn Rose",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "id": "tt_dagger",
+   "name": "Dagger",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "gig": "ossuary_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "tt_moth",
+   "name": "Moth",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "gig": "ossuary_1",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "tt_sleeve",
+   "name": "Bone Sleeve",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "gig": "ossuary_2",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "tt_script",
+   "name": "Marrow Script",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "gig": "ossuary_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "tt_ravens",
+   "name": "Two Ravens",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "shop": 300,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "tt_knuckles",
+   "name": "Knuckle Letters",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "shop": 260,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "tt_eye",
+   "name": "Third Eye",
+   "category": "tattoo",
+   "placeholder": "gray box: tattoo",
+   "source": {
+    "shop": 340,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "sp_candles",
+   "name": "Candle Rows",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "id": "sp_bones",
+   "name": "Bone Pile",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "sp_coffin",
+   "name": "Coffin Amp Stand",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "id": "sp_banner",
+   "name": "Torn Banner",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 300,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "sp_chandelier",
+   "name": "Small Bone Chandelier",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 420,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "spfx_embers",
+   "name": "Ember Burst",
+   "category": "starpowerfx",
+   "placeholder": "gray box: starpowerfx",
+   "source": {
+    "gig": "ossuary_3",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "spfx_ghost",
+   "name": "Ghost Flame",
+   "category": "starpowerfx",
+   "placeholder": "gray box: starpowerfx",
+   "source": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "id": "spfx_static",
+   "name": "TV Static",
+   "category": "starpowerfx",
+   "placeholder": "gray box: starpowerfx",
+   "source": {
+    "shop": 380,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "spfx_bats",
+   "name": "Bat Swarm",
+   "category": "starpowerfx",
+   "placeholder": "gray box: starpowerfx",
+   "source": {
+    "shop": 450,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "hud_bone",
+   "name": "Bone HUD",
+   "category": "hudtheme",
+   "placeholder": "gray box: hudtheme",
+   "source": {
+    "gig": "ossuary_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "hud_rust",
+   "name": "Rust HUD",
+   "category": "hudtheme",
+   "placeholder": "gray box: hudtheme",
+   "source": {
+    "shop": 350,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "hud_neon",
+   "name": "Neon HUD",
+   "category": "hudtheme",
+   "placeholder": "gray box: hudtheme",
+   "source": {
+    "shop": 480,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "lt_candle",
+   "name": "Candlelight",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "id": "lt_bloodmoon",
+   "name": "Blood Moon",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_4",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "lt_strobe_soft",
+   "name": "Slow Strobe",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 320,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "lt_custom",
+   "name": "Custom Lighting",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 420,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "of2_guitar",
+   "name": "Second Outfit: You",
+   "category": "outfit",
+   "placeholder": "gray box: outfit",
+   "source": {
+    "gig": "ossuary_2"
+   }
+  },
+  {
+   "id": "of2_bass",
+   "name": "Second Outfit: Dee",
+   "category": "outfit",
+   "placeholder": "gray box: outfit",
+   "source": {
+    "gig": "ossuary_3"
+   }
+  },
+  {
+   "id": "of2_drums",
+   "name": "Second Outfit: Pike",
+   "category": "outfit",
+   "placeholder": "gray box: outfit",
+   "source": {
+    "shop": 280,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "of2_vocals",
+   "name": "Second Outfit: Singer",
+   "category": "outfit",
+   "placeholder": "gray box: outfit",
+   "source": {
+    "shop": 280,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "hard_oss",
+   "name": "Cracked Halo",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "ossuary_4",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "hard_oss2",
+   "name": "Organ Pipe Mic Stand",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "ossuary_2",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "py_columns",
+   "name": "Fire Columns",
+   "category": "pyro",
+   "placeholder": "gray box: pyro",
+   "source": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "id": "py_sparks",
+   "name": "Spark Fountains",
+   "category": "pyro",
+   "placeholder": "gray box: pyro",
+   "source": {
+    "gig": "arena_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "py_jets",
+   "name": "Flame Jets",
+   "category": "pyro",
+   "placeholder": "gray box: pyro",
+   "source": {
+    "gig": "arena_2",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "py_finale",
+   "name": "Finale Burst",
+   "category": "pyro",
+   "placeholder": "gray box: pyro",
+   "source": {
+    "shop": 900,
+    "venue": "gravewater"
+   }
+  },
+  {
+   "id": "dk_skull",
+   "name": "Skull Drum Kit",
+   "category": "drumkit",
+   "placeholder": "gray box: drumkit",
+   "source": {
+    "gig": "arena_2"
+   }
+  },
+  {
+   "id": "gtr_widow",
+   "name": "The Widow",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "id": "gtr_gravewater",
+   "name": "Gravewater Flying V",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "arena_4"
+   }
+  },
+  {
+   "id": "gtr_ribcage",
+   "name": "Ribcage Twin-Neck",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "arena_3",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "gtr_lantern",
+   "name": "Lantern Baritone",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "shop": 1200,
+    "venue": "gravewater"
+   }
+  },
+  {
+   "id": "afb_flames",
+   "name": "Burning Fretboard",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "gig": "arena_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "afb_water",
+   "name": "Black Water Fretboard",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "gig": "arena_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "afb_static",
+   "name": "Static Fretboard",
+   "category": "fretboard",
+   "placeholder": "gray box: fretboard",
+   "source": {
+    "shop": 1000,
+    "venue": "gravewater"
+   }
+  },
+  {
+   "id": "cr_lighters",
+   "name": "Lighters Up",
+   "category": "crowdstyle",
+   "placeholder": "gray box: crowdstyle",
+   "source": {
+    "gig": "arena_1",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "cr_phones",
+   "name": "Phone Lights",
+   "category": "crowdstyle",
+   "placeholder": "gray box: crowdstyle",
+   "source": {
+    "gig": "arena_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cr_masks",
+   "name": "Skull Masks",
+   "category": "crowdstyle",
+   "placeholder": "gray box: crowdstyle",
+   "source": {
+    "gig": "arena_4",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "cr_pit",
+   "name": "Circle Pit",
+   "category": "crowdstyle",
+   "placeholder": "gray box: crowdstyle",
+   "source": {
+    "shop": 800,
+    "venue": "gravewater"
+   }
+  },
+  {
+   "id": "hard_arena",
+   "name": "Gold Tooth Pick",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "arena_4",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "hard_arena2",
+   "name": "Arena Light Rig",
+   "category": "special",
+   "placeholder": "gray box: special",
+   "source": {
+    "gig": "arena_2",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "ch_wren_mic",
+   "name": "Wren's Taped Microphone",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "singer",
+    "option": "wren"
+   }
+  },
+  {
+   "id": "ch_nola_mic",
+   "name": "Nola's Busking Mic",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "singer",
+    "option": "nola"
+   }
+  },
+  {
+   "id": "ch_contract_jacket",
+   "name": "Label Satin Jacket",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "vance",
+    "option": "sign"
+   }
+  },
+  {
+   "id": "ch_diy_patch",
+   "name": "DIY Forever Patch",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "vance",
+    "option": "refuse"
+   }
+  },
+  {
+   "id": "ch_gravetax_shirt",
+   "name": "Grave Tax Tour Shirt",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "opener",
+    "option": "gravetax"
+   }
+  },
+  {
+   "id": "ch_basement_flyer",
+   "name": "Basement Kids Flyer Wall",
+   "category": "choice",
+   "placeholder": "gray box: choice",
+   "source": {
+    "choice": "opener",
+    "option": "basementkids"
+   }
+  },
+  {
+   "id": "nightmare_tour",
+   "name": "Nightmare Tour",
+   "category": "feature",
+   "placeholder": "remixed setlists (later)",
+   "source": {
+    "ending": "any"
+   }
+  },
+  {
+   "id": "gtr_dutch",
+   "name": "Dutch's Old Guitar",
+   "category": "guitar",
+   "placeholder": "gray box: guitar",
+   "source": {
+    "gig": "epilogue"
+   }
+  },
+  {
+   "id": "end_free",
+   "name": "Our Own Name Banner",
+   "category": "ending",
+   "placeholder": "gray box: ending",
+   "source": {
+    "ending": "free"
+   }
+  },
+  {
+   "id": "end_signed",
+   "name": "Gold Record (Vance)",
+   "category": "ending",
+   "placeholder": "gray box: ending",
+   "source": {
+    "ending": "signed"
+   }
+  },
+  {
+   "id": "gold_marrow",
+   "name": "Gold Skin: The Marrow",
+   "category": "goldskin",
+   "placeholder": "gold material",
+   "source": {
+    "venueGold": "marrow"
+   }
+  },
+  {
+   "id": "gold_coldstorage",
+   "name": "Gold Skin: Cold Storage",
+   "category": "goldskin",
+   "placeholder": "gold material",
+   "source": {
+    "venueGold": "coldstorage"
+   }
+  },
+  {
+   "id": "gold_ossuary",
+   "name": "Gold Skin: The Ossuary",
+   "category": "goldskin",
+   "placeholder": "gold material",
+   "source": {
+    "venueGold": "ossuary"
+   }
+  },
+  {
+   "id": "gold_gravewater",
+   "name": "Gold Skin: Gravewater Arena",
+   "category": "goldskin",
+   "placeholder": "gold material",
+   "source": {
+    "venueGold": "gravewater"
+   }
+  },
+  {
+   "id": "bk_skull",
+   "name": "Blood Skull Banner",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_1"
+   }
+  },
+  {
+   "id": "lt_white",
+   "name": "Bone White Lights",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "fl_planks",
+   "name": "Gray Plank Floor",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_1",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "fl_check",
+   "name": "Butcher Check Floor",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_2"
+   }
+  },
+  {
+   "id": "rs_cask",
+   "name": "Old Cask Riser",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "lm_lantern",
+   "name": "Lanterns",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_3"
+   }
+  },
+  {
+   "id": "bm_thin",
+   "name": "Thin Beams",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "rg_truss",
+   "name": "Road Truss",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_4"
+   }
+  },
+  {
+   "id": "rs_lids",
+   "name": "Coffin Lid Riser",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "marrow_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cp_jaw",
+   "name": "The Jaw",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 120,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "pr_chains",
+   "name": "Hanging Chains",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 70,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "lt_moonblue",
+   "name": "Moon Blue Lights",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 60,
+    "venue": "marrow"
+   }
+  },
+  {
+   "id": "bk_tiles",
+   "name": "Butcher Tile Wall",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_1"
+   }
+  },
+  {
+   "id": "fg_knee",
+   "name": "Knee Deep Fog",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "pr_fire",
+   "name": "Fire Barrels",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_2"
+   }
+  },
+  {
+   "id": "mv_sweep",
+   "name": "Slow Sweep Lights",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_2",
+    "bonus": 1
+   }
+  },
+  {
+   "id": "fl_grate",
+   "name": "Rusty Grate Floor",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_3"
+   }
+  },
+  {
+   "id": "bm_wide",
+   "name": "Wide Beams",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cp_skull",
+   "name": "Big Skull",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_4"
+   }
+  },
+  {
+   "id": "am_tv",
+   "name": "Dead TV Amps",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "lm_skull",
+   "name": "Skull Lamps",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 120,
+    "venue": "coldstorage"
+   }
+  },
+  {
+   "id": "pr_graves",
+   "name": "Gravestones",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "cold_2",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "lt_bruise",
+   "name": "Bruise Purple Lights",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "arena_3"
+   }
+  },
+  {
+   "id": "bk_crypt",
+   "name": "Crypt Wall",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_1"
+   }
+  },
+  {
+   "id": "fl_bones",
+   "name": "Bone Floor",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "mv_chase",
+   "name": "Chasing Lights",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_2",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "rs_bones",
+   "name": "Bone Stack Riser",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_3",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "am_organ",
+   "name": "Pipe Organ Amps",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_4"
+   }
+  },
+  {
+   "id": "fg_thick",
+   "name": "Thick Fog",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_4",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "cp_hands",
+   "name": "Grave Hands",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 120,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "bk_glass",
+   "name": "Stained Glass Wall",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "shop": 150,
+    "venue": "ossuary"
+   }
+  },
+  {
+   "id": "am_skull",
+   "name": "Skull Cabs",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "ossuary_3",
+    "minDifficulty": "Hard"
+   }
+  },
+  {
+   "id": "rg_ring",
+   "name": "Halo Light Rig",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "arena_1"
+   }
+  },
+  {
+   "id": "bk_flames",
+   "name": "Hellfire Backdrop",
+   "category": "stageprop",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "arena_1",
+    "bonus": 0
+   }
+  },
+  {
+   "id": "rg_ribs",
+   "name": "Rib Cage Light Rig",
+   "category": "lighting",
+   "placeholder": "made (The Boneyard)",
+   "source": {
+    "gig": "arena_2"
+   }
+  }
+ ]
+}

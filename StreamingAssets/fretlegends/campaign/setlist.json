@@ -1,0 +1,721 @@
+{
+  "version": 2,
+  "note": "Campaign venues, gigs, songs, goals and rewards. Edit freely. Songs: artist/title are matched against your library, 'hash' pins one chart (Tools/SongReport --write-hashes). Each gig's main goal is its star gate (campaign.json starGate); 'bonus' are the 2 bonus goals (types: stars, fiveStar, fullCombo, accuracy, starPower, streak, noFail). Venue numbers: fans needed to open it, cash and fans per star, cash and fans for finishing a gig, cash per bonus goal. 'crowd' = how full the room is (0-1).",
+  "venues": [
+    {
+      "id": "marrow",
+      "name": "The Marrow",
+      "venue": "Marrow",
+      "fansToOpen": 0,
+      "cashPerStar": 6,
+      "fansPerStar": 15,
+      "gigCash": 60,
+      "gigFans": 50,
+      "goalCash": 40,
+      "gigs": [
+        {
+          "id": "marrow_1",
+          "name": "Open Mic",
+          "crowd": 0.25,
+          "bonus": [
+            {
+              "type": "stars",
+              "value": 12,
+              "cash": 40
+            },
+            {
+              "type": "accuracy",
+              "value": 80,
+              "cash": 40
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Nirvana",
+              "title": "Something in the Way",
+              "hash": "A18D4192A031D5625589D447FFC32FE3FA907EE6"
+            },
+            {
+              "artist": "Sublime",
+              "title": "What I Got",
+              "hash": "E2CFA1D28F004083029C57E52EE07B7812309206"
+            },
+            {
+              "artist": "Ramones",
+              "title": "I Wanna Be Sedated",
+              "hash": "0C43CFD8ACBB00B4DCB6A8BDDEE47D82F8A2B821"
+            },
+            {
+              "artist": "Joan Jett & the Blackhearts",
+              "title": "I Love Rock 'n Roll",
+              "hash": "06438301FAB90DC0F95BC3DD686BBC49C552DFC8"
+            }
+          ]
+        },
+        {
+          "id": "marrow_2",
+          "name": "Nobody Tuesday",
+          "crowd": 0.5,
+          "bonus": [
+            {
+              "type": "fiveStar",
+              "value": 1,
+              "cash": 40
+            },
+            {
+              "type": "streak",
+              "value": 50,
+              "cash": 40
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Radiohead",
+              "title": "Creep",
+              "hash": "7B9EDB2690E05E25C448B246358A40B062FCB736"
+            },
+            {
+              "artist": "Local H",
+              "title": "Bound for the Floor",
+              "hash": "D1FB5E27639E769F2C9607B1281F0BA0B5EE9E1B"
+            },
+            {
+              "artist": "Deep Purple",
+              "title": "Smoke on the Water",
+              "hash": "C5EFA722BFB7931A0E1133A217B7AB54B223DA64"
+            },
+            {
+              "artist": "Blink 182",
+              "title": "All The Small Things",
+              "hash": "9D5588F5E53A19D49951285868D2EC949199E33A"
+            }
+          ]
+        },
+        {
+          "id": "marrow_3",
+          "name": "Paid in Drinks",
+          "crowd": 0.75,
+          "bonus": [
+            {
+              "type": "starPower",
+              "value": 3,
+              "cash": 40
+            },
+            {
+              "type": "accuracy",
+              "value": 85,
+              "cash": 40
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Puddle of Mudd",
+              "title": "Blurry",
+              "hash": "472C5319874E6B4436B258380CE2863336FE940D"
+            },
+            {
+              "artist": "Staind",
+              "title": "So Far Away",
+              "hash": "5F741EDB8FEFE9593C31BF85997544E0A61D901F"
+            },
+            {
+              "artist": "Stone Temple Pilots",
+              "title": "Plush",
+              "hash": "F9954A74B4D273879B39A850F76E9BFBC0CF5F14"
+            },
+            {
+              "artist": "Weezer",
+              "title": "Buddy Holly",
+              "hash": "540F0EFE811896739EED9FAC573497C09316CE04"
+            }
+          ]
+        },
+        {
+          "id": "marrow_4",
+          "name": "Friday Headliner",
+          "crowd": 1.0,
+          "bonus": [
+            {
+              "type": "stars",
+              "value": 16,
+              "cash": 40
+            },
+            {
+              "type": "fullCombo",
+              "value": 1,
+              "cash": 40
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Creed",
+              "title": "Higher",
+              "hash": "2BD52FE698390AC9C3B1EF67A1D036054F640BEA"
+            },
+            {
+              "artist": "Incubus",
+              "title": "Drive",
+              "hash": "1ABA554BC3EA2486544446026295615505B0226F"
+            },
+            {
+              "artist": "Sum 41",
+              "title": "Fat Lip",
+              "hash": "6AC9F5AFCAC7B992BAD0B87448E92524176BDFD5"
+            },
+            {
+              "artist": "Nirvana",
+              "title": "In Bloom",
+              "hash": "1F316C830A669CA90A2C98E604A6AEE53CE1E4A9"
+            }
+          ],
+          "encore": {
+            "artist": "Deftones",
+            "title": "Change (In the House of Flies)",
+            "hash": "A3C15C71243D5CF4D4A25A3663B5EF370942DD29"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coldstorage",
+      "name": "Cold Storage",
+      "venue": "ColdStorage",
+      "fansToOpen": 800,
+      "cashPerStar": 10,
+      "fansPerStar": 40,
+      "gigCash": 100,
+      "gigFans": 150,
+      "goalCash": 70,
+      "gigs": [
+        {
+          "id": "cold_1",
+          "name": "First Load-In",
+          "crowd": 0.25,
+          "bonus": [
+            {
+              "type": "streak",
+              "value": 100,
+              "cash": 70
+            },
+            {
+              "type": "starPower",
+              "value": 4,
+              "cash": 70
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Linkin Park",
+              "title": "One Step Closer",
+              "hash": "39E13208FB19ACCD0F639CFAF0A7577E3CB5C97D"
+            },
+            {
+              "artist": "Limp Bizkit",
+              "title": "My Way",
+              "hash": "B78C344822F3E8545057628D2F42719ADC321CA8"
+            },
+            {
+              "artist": "Korn",
+              "title": "Got the Life",
+              "hash": "0B1D65E39C3DF01595D46C8921F20570AE2BD3DB"
+            },
+            {
+              "artist": "P.O.D.",
+              "title": "Southtown",
+              "hash": "7814E6BA884F56563EBB19A22475B54CB169F2BB"
+            }
+          ]
+        },
+        {
+          "id": "cold_2",
+          "name": "Basement Kids",
+          "crowd": 0.5,
+          "bonus": [
+            {
+              "type": "fiveStar",
+              "value": 2,
+              "cash": 70
+            },
+            {
+              "type": "accuracy",
+              "value": 85,
+              "cash": 70
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Title Fight",
+              "title": "Head in the Ceiling Fan",
+              "hash": "CF8E6BEEDB3E30FC20079EC485C1EE85B1D4024C"
+            },
+            {
+              "artist": "Basement",
+              "title": "Covet",
+              "hash": "36F82D6D15D8F36ADC0085B64302EC44BD9EFA19"
+            },
+            {
+              "artist": "Superheaven",
+              "title": "Youngest Daughter",
+              "hash": "32C14110CB643751C86EFB1E8641055398C6F331"
+            },
+            {
+              "artist": "Citizen",
+              "title": "The Night I Drove Alone",
+              "hash": "3BD28E2D27FC2BB6C196D2509FA435BD5B807CBC"
+            }
+          ]
+        },
+        {
+          "id": "cold_3",
+          "name": "Power's Out",
+          "crowd": 0.75,
+          "bonus": [
+            {
+              "type": "noFail",
+              "value": 1,
+              "cash": 70
+            },
+            {
+              "type": "streak",
+              "value": 150,
+              "cash": 70
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Drowning Pool",
+              "title": "Bodies",
+              "hash": "BDE4EC27DAF91F127D0EB79EB8FADE5D96F584E0"
+            },
+            {
+              "artist": "Kittie",
+              "title": "Brackish",
+              "hash": "31A82993FCC2CFC908A44B2C302479AF742549BD"
+            },
+            {
+              "artist": "Sevendust",
+              "title": "Bender",
+              "hash": "30C3F9D6D8A0C5BF180FC9CA74AC03AC4B90E4C9"
+            },
+            {
+              "artist": "Limp Bizkit",
+              "title": "Break Stuff",
+              "hash": "8526524C840DA659BBAF28F6CC72B678AFF8D5F2"
+            }
+          ]
+        },
+        {
+          "id": "cold_4",
+          "name": "Battle with Grave Tax",
+          "crowd": 1.0,
+          "bonus": [
+            {
+              "type": "stars",
+              "value": 17,
+              "cash": 70
+            },
+            {
+              "type": "fullCombo",
+              "value": 1,
+              "cash": 70
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Deftones",
+              "title": "My Own Summer (Shove It)",
+              "hash": "900A842F187A95E77F39637E05AE92BE5E8DC692"
+            },
+            {
+              "artist": "Rage Against the Machine",
+              "title": "Killing in the Name",
+              "hash": "E40437CC6D2D1BE39F275A9221EC63F364713021"
+            },
+            {
+              "artist": "System of a Down",
+              "title": "Chop Suey",
+              "hash": "1F11AB67F3923F4BAF8E0B9AB9C21B5D1AEE124F"
+            },
+            {
+              "artist": "Linkin Park",
+              "title": "Faint",
+              "hash": "CE2D86F98BCF66BFF6BF282697B028DDDF35C817"
+            }
+          ],
+          "encore": {
+            "artist": "Korn",
+            "title": "Blind",
+            "hash": "CF25619C60A1549443C48506D9E4C79C61998A7A"
+          },
+          "battle": {
+            "rival": "Grave Tax",
+            "stars": [2.5, 2.75, 3.0, 3.5, 4.0],
+            "win": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "ossuary",
+      "name": "The Ossuary",
+      "venue": "Ossuary",
+      "fansToOpen": 3000,
+      "cashPerStar": 16,
+      "fansPerStar": 100,
+      "gigCash": 160,
+      "gigFans": 400,
+      "goalCash": 110,
+      "gigs": [
+        {
+          "id": "ossuary_1",
+          "name": "Opening Act",
+          "crowd": 0.25,
+          "bonus": [
+            {
+              "type": "accuracy",
+              "value": 88,
+              "cash": 110
+            },
+            {
+              "type": "starPower",
+              "value": 5,
+              "cash": 110
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Alice in Chains",
+              "title": "Man in the Box",
+              "hash": "BB6D2F4821366D8868842983A4FC7D6084BE87E1"
+            },
+            {
+              "artist": "A Perfect Circle",
+              "title": "Judith",
+              "hash": "E3781E71C7F44A13BD921F246055A9AF602CAE2B"
+            },
+            {
+              "artist": "Audioslave",
+              "title": "Cochise",
+              "hash": "173EF4B799CE149404E5FE56609E0FD278532449"
+            },
+            {
+              "artist": "Chevelle",
+              "title": "Send the Pain Below",
+              "hash": "DE3AB6EA193A5467BAA893F6B06E53791260F03A"
+            }
+          ]
+        },
+        {
+          "id": "ossuary_2",
+          "name": "The Quiet Set",
+          "crowd": 0.5,
+          "bonus": [
+            {
+              "type": "fiveStar",
+              "value": 2,
+              "cash": 110
+            },
+            {
+              "type": "streak",
+              "value": 200,
+              "cash": 110
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Deftones",
+              "title": "Sextape",
+              "hash": "252F315438070EC1B32595BF4A0723DBEC29D0D8"
+            },
+            {
+              "artist": "Loathe",
+              "title": "Is It Really You?",
+              "hash": "9FEF104284261EE8AB65410B898C76CCDF9D9CBF"
+            },
+            {
+              "artist": "Radiohead",
+              "title": "Jigsaw Falling Into Place",
+              "hash": "57B42CE7D86CD3EC7AEC053297707686108B420B",
+              "overchart": true
+            },
+            {
+              "artist": "The Smashing Pumpkins",
+              "title": "Mayonaise",
+              "hash": "1BBE52CE7A6872180A96C13C428FCE9B9C21CD34"
+            }
+          ]
+        },
+        {
+          "id": "ossuary_3",
+          "name": "Sold Out",
+          "crowd": 0.75,
+          "bonus": [
+            {
+              "type": "noFail",
+              "value": 1,
+              "cash": 110
+            },
+            {
+              "type": "stars",
+              "value": 15,
+              "cash": 110
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Bad Omens",
+              "title": "Just Pretend",
+              "hash": "716F73ACEEE77DF6FAE0544261E695E1EC219872"
+            },
+            {
+              "artist": "Pierce the Veil",
+              "title": "Hold on Till May",
+              "hash": "B711E46B87A3D5FCED99A8CE059B58023595C8BF"
+            },
+            {
+              "artist": "Bring Me The Horizon",
+              "title": "Throne",
+              "hash": "BBD3810DD643BC52CFDE8E92308F6142BE80B447"
+            },
+            {
+              "artist": "Thornhill",
+              "title": "Obsession",
+              "hash": "D4F30B5B49194EEF519CF9F049C1DE509E985739"
+            }
+          ]
+        },
+        {
+          "id": "ossuary_4",
+          "name": "The Contract",
+          "crowd": 1.0,
+          "bonus": [
+            {
+              "type": "fullCombo",
+              "value": 1,
+              "cash": 110
+            },
+            {
+              "type": "accuracy",
+              "value": 90,
+              "cash": 110
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Foo Fighters",
+              "title": "The Pretender",
+              "hash": "16833622FA48EAF745A96625A2F87DFF654242EA"
+            },
+            {
+              "artist": "My Chemical Romance",
+              "title": "Dead!",
+              "hash": "FF6E66702500D406C2FDAA2B9534AFFF58DD0DE9"
+            },
+            {
+              "artist": "Queens of the Stone Age",
+              "title": "No One Knows",
+              "hash": "F8DB28139456FE10E6DFF5F9BEEDC615733E3C15"
+            },
+            {
+              "artist": "Deftones",
+              "title": "Diamond Eyes",
+              "hash": "C9345100FACE5F8871F4761928B069D4B8C117DC"
+            }
+          ],
+          "encore": {
+            "artist": "Avenged Sevenfold",
+            "title": "Beast and the Harlot",
+            "hash": "DE4EE02EE94409E226318F97BAAB422ADA6A6E57"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gravewater",
+      "name": "Gravewater Arena",
+      "venue": "GravewaterArena",
+      "fansToOpen": 9000,
+      "cashPerStar": 25,
+      "fansPerStar": 250,
+      "gigCash": 250,
+      "gigFans": 1000,
+      "goalCash": 180,
+      "gigs": [
+        {
+          "id": "arena_1",
+          "name": "Soundcheck",
+          "crowd": 0.25,
+          "bonus": [
+            {
+              "type": "streak",
+              "value": 250,
+              "cash": 180
+            },
+            {
+              "type": "starPower",
+              "value": 6,
+              "cash": 180
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Slipknot",
+              "title": "Eyeless",
+              "hash": "575DC3310EE69C12635FA2ECAE3FFB98B778F951"
+            },
+            {
+              "artist": "Mastodon",
+              "title": "Blood and Thunder",
+              "hash": "A8A96D8F32CD971E80479E0BC64B7504B4820F06"
+            },
+            {
+              "artist": "Killswitch Engage",
+              "title": "The End of Heartache",
+              "hash": "35F500ADB262B1DE3B563ADB706EE6823AA81137"
+            },
+            {
+              "artist": "Metallica",
+              "title": "Master of Puppets",
+              "hash": "E2C594952D6D509E6F56E4A2D059DD943ACFF914"
+            }
+          ]
+        },
+        {
+          "id": "arena_2",
+          "name": "Old Gods",
+          "crowd": 0.5,
+          "bonus": [
+            {
+              "type": "fiveStar",
+              "value": 2,
+              "cash": 180
+            },
+            {
+              "type": "accuracy",
+              "value": 90,
+              "cash": 180
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Black Sabbath",
+              "title": "War Pigs",
+              "hash": "8FEDD6E44D5B8D618D68FBC779795F1DA1EE97A7"
+            },
+            {
+              "artist": "Guns N' Roses",
+              "title": "Sweet Child o' Mine",
+              "hash": "28E5B1EC56A34F9EA657F50558707057FF2F1465"
+            },
+            {
+              "artist": "Ozzy Osbourne",
+              "title": "Bark at the Moon",
+              "hash": "DE5B41A6CA0ADFC2CE33F6F403E4D595CCF02194"
+            },
+            {
+              "artist": "Pantera",
+              "title": "Cowboys from Hell",
+              "hash": "E7094F0DB85B69C4724118DC65064EA580ADCFB9"
+            }
+          ]
+        },
+        {
+          "id": "arena_3",
+          "name": "The Long Night",
+          "crowd": 0.75,
+          "bonus": [
+            {
+              "type": "noFail",
+              "value": 1,
+              "cash": 180
+            },
+            {
+              "type": "streak",
+              "value": 300,
+              "cash": 180
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Lamb of God",
+              "title": "Laid to Rest",
+              "hash": "11B0C78243176B35CCD5BED6FF60B9B8256CC6A1"
+            },
+            {
+              "artist": "Megadeth",
+              "title": "Hangar 18",
+              "hash": "E20F55952DA93F4B34318027AFA6FC6CE9EA116F"
+            },
+            {
+              "artist": "Rush",
+              "title": "YYZ",
+              "hash": "B56FD9D43F74C58610A0D2FFBB0A00824BF66BFA"
+            },
+            {
+              "artist": "Avenged Sevenfold",
+              "title": "Shepherd of Fire",
+              "hash": "61DCEDDD10ED40993B3D0784C671E336EB6D859F"
+            }
+          ]
+        },
+        {
+          "id": "arena_4",
+          "name": "Headliner",
+          "crowd": 1.0,
+          "bonus": [
+            {
+              "type": "stars",
+              "value": 18,
+              "cash": 180
+            },
+            {
+              "type": "fullCombo",
+              "value": 2,
+              "cash": 180
+            }
+          ],
+          "songs": [
+            {
+              "artist": "Pantera",
+              "title": "Floods",
+              "hash": "52DB0ACAEFA752DDF14C21171E4A1D0DF4FD9F63"
+            },
+            {
+              "artist": "Avenged Sevenfold",
+              "title": "Almost Easy",
+              "hash": "E0BC30A8A275FCC360C16AE24485F1C5348ABE66"
+            },
+            {
+              "artist": "Deftones",
+              "title": "Rocket Skates",
+              "hash": "ED2DCCA45D1076E4D9E3D14C553AA5315653077D"
+            },
+            {
+              "artist": "Buckethead",
+              "title": "Jordan",
+              "hash": "910929D15C1DF484B6DE8DB1F3037D1C17037E64"
+            }
+          ],
+          "encore": {
+            "artist": "Lynyrd Skynyrd",
+            "title": "Free Bird",
+            "hash": "924E25F0DF8D075EBD410A67366C5C95F0EE42AB"
+          }
+        }
+      ]
+    }
+  ],
+  "epilogue": {
+    "id": "epilogue",
+    "name": "Last Night at The Marrow",
+    "venue": "Marrow",
+    "cannotFail": true,
+    "songs": [
+      {
+        "artist": "Linkin Park",
+        "title": "In the End",
+        "hash": "EE2B7158A0D9C8E2CD80EEBB9CD2BBB56E855752"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "note": "Global campaign rules, the band, the 3 story choices and the 2 endings. Names are drafts for the story step.",
+  "starGate": {
+    "first": 0.5,
+    "last": 0.65
+  },
+  "maxStars": 5,
+  "difficultyCash": {
+    "Easy": 1.0,
+    "Medium": 1.25,
+    "Hard": 1.5,
+    "Expert": 2.0
+  },
+  "failsBeforeHelp": 3,
+  "quickPlayStartOpen": 25,
+  "missedChoiceItemPrice": 400,
+  "band": [
+    {
+      "id": "guitar",
+      "role": "guitar",
+      "name": "You",
+      "joins": "start"
+    },
+    {
+      "id": "bass",
+      "role": "bass",
+      "name": "Dee Moss",
+      "joins": "marrow_2",
+      "session": "Session bassist"
+    },
+    {
+      "id": "drums",
+      "role": "drums",
+      "name": "Pike Okafor",
+      "joins": "marrow_3",
+      "session": "Session drummer"
+    },
+    {
+      "id": "vocals",
+      "role": "vocals",
+      "name": "(your choice)",
+      "joins": "cold_2",
+      "session": "Session singer",
+      "choice": "singer"
+    }
+  ],
+  "characters": [
+    {
+      "id": "dutch",
+      "name": "Dutch",
+      "about": "Owns The Marrow, a dying bar."
+    },
+    {
+      "id": "vance",
+      "name": "Vance",
+      "about": "Label man with a shortcut and strings attached."
+    },
+    {
+      "id": "gravetax",
+      "name": "Grave Tax",
+      "about": "Rival band, always a step ahead."
+    }
+  ],
+  "choices": [
+    {
+      "id": "singer",
+      "at": "cold_1",
+      "question": "Who sings?",
+      "options": [
+        {
+          "id": "wren",
+          "name": "Wren Calloway",
+          "about": "Sang in her dad's church until they asked her to sing less. Loud, careful, never late."
+        },
+        {
+          "id": "nola",
+          "name": "Nola Briggs",
+          "about": "Sings under the 9th Street bridge for bus money. Raw, fearless, has never had a roof."
+        }
+      ],
+      "when": "after"
+    },
+    {
+      "id": "vance",
+      "at": "ossuary_4",
+      "question": "Sign with Vance?",
+      "options": [
+        {
+          "id": "sign",
+          "name": "Sign",
+          "about": "The arena, a bus and a studio, now. Black Ledger keeps your masters and your name and picks the singles."
+        },
+        {
+          "id": "refuse",
+          "name": "Refuse",
+          "about": "Keep the name and every song. No bus, no studio, no help. Just the four of you and a van."
+        }
+      ]
+    },
+    {
+      "id": "opener",
+      "at": "arena_4",
+      "question": "Who opens the arena show?",
+      "options": [
+        {
+          "id": "gravetax",
+          "name": "Grave Tax"
+        },
+        {
+          "id": "basementkids",
+          "name": "The Basement Kids"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "free",
+      "name": "Our Own Name",
+      "when": {
+        "vance": "refuse"
+      }
+    },
+    {
+      "id": "signed",
+      "name": "Vance's Band",
+      "when": {
+        "vance": "sign"
+      }
+    }
+  ]
+}
