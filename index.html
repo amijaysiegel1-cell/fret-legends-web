@@ -35,32 +35,38 @@
 <script>
 'use strict';
 const $ = id => document.getElementById(id), stage = $('stage'), game = $('game');
-const SIZES = {"Web.data": 106139534, "Web.wasm": 73027478}, VERSION = 'a62e0fb98f';
+const SIZES = {"Web.data": 106137291, "Web.wasm": 73041843}, VERSION = 'fc01e0f9b5';
 const phone = matchMedia('(pointer: coarse)').matches, asked = new URLSearchParams(location.search);
 
 // ---------------------------------------------------------------- how far it got (a phone that runs out of memory just kills the page)
-let memory = null, lastLine = '', step = '', done = false;
+let memory = null, lastLine = '', step = '', done = false, noted = 0;
 const megabytes = () => memory ? Math.round(memory.buffer.byteLength / 1048576) : 0;
 const store = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
-const note = s => { if (done) return; step = s; store('fl_stopped', `${s}, ${megabytes()} MB${lastLine ? ', ' + lastLine : ''}`); };
+const note = s => { if (done) return; step = s; noted = performance.now(); store('fl_stopped', `${s}, ${megabytes()} MB${lastLine ? ', ' + lastLine : ''}`); };
 let stopped = null; try { stopped = localStorage.getItem('fl_stopped'); } catch (e) {}
 for (const k of ['log', 'warn', 'error']) {
   const was = console[k].bind(console);
-  console[k] = (...a) => { was(...a); if (!done && step) { lastLine = String(a[0]).replace(/<[^>]*>/g, '').trim().slice(0, 90); note(step); } };
+  console[k] = (...a) => { was(...a); if (!done && step) { lastLine = String(a[0]).replace(/<[^>]*>/g, '').trim().slice(0, 90); if (performance.now() - noted > 300) note(step); } };
 }
 {
   const grow = WebAssembly.Memory.prototype.grow;
   WebAssembly.Memory.prototype.grow = function (n) { memory = this; const r = grow.call(this, n); note(step); return r; };
 }
+for (const k of ['instantiate', 'instantiateStreaming']) {
+  const was = WebAssembly[k];
+  WebAssembly[k] = (...a) => was.apply(WebAssembly, a).then(r => { memory = (r.instance || r).exports.memory || memory; note(step); return r; });
+}
 addEventListener('pagehide', () => store('fl_stopped', null));   // left on purpose: not a crash
 
 // ---------------------------------------------------------------- the game's files come zipped and are unpacked as they arrive
-const plainFetch = window.fetch.bind(window);
+const plainFetch = window.fetch.bind(window), fresh = asked.has('fresh');
 window.fetch = (what, how) => {
   const name = String(what && what.url || what).split('/').pop();
   if (!(name in SIZES)) return plainFetch(what, how);
-  return plainFetch(`Build/${name}.bin?v=${VERSION}`).then(r => {
-    if (!r.ok) throw new Error(`${name}: ${r.status}`);
+  const url = `Build/${name}.bin?v=${VERSION}`;
+  // a half-saved copy can come back as an empty answer: get the file afresh then
+  return plainFetch(url, fresh ? { cache: 'reload' } : {}).then(r => r.status === 200 ? r : plainFetch(url, { cache: 'reload' })).then(r => {
+    if (r.status !== 200) throw new Error(`${name}: ${r.status}`);
     return new Response(r.body.pipeThrough(new DecompressionStream('gzip')), { headers: {
       'Content-Type': name.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream', 'Content-Length': SIZES[name] } });
   });
@@ -69,7 +75,7 @@ window.fetch = (what, how) => {
 // no MIDI: the library asks for access (a question on phones) and a refusal stops the game, so it is left unanswered
 navigator.requestMIDIAccess = () => new Promise(() => {});
 // a refused fullscreen or sound request is no crash: keep it from Unity's error box, which freezes the page
-addEventListener('unhandledrejection', e => { console.warn('ignored: ' + e.reason); e.preventDefault(); e.stopImmediatePropagation(); });
+addEventListener('unhandledrejection', e => { if (step.startsWith('getting the files')) { fail('The download stopped.'); $('go').onclick = () => { asked.set('fresh', 1); location.search = asked; }; } console.warn('ignored: ' + e.reason); e.preventDefault(); e.stopImmediatePropagation(); });
 
 // ---------------------------------------------------------------- the picture: upright, or turned for the screens that are drawn wide
 let tall = true, turn = 0;
@@ -165,7 +171,7 @@ function start() {
     autoSyncPersistentDataPath: true,
     devicePixelRatio: Math.min(devicePixelRatio || 1, 1.5),   // the gritty low-res look needs no more, and 3x costs a lot
   }, p => { $('fill').style.width = 100 * p + '%'; note(p < .9 ? `getting the files ${Math.round(p * 100)}%` : 'starting the engine'); })
-    .then(u => { unity = u; if (!done) { note('opening the game'); $('load').style.display = 'none'; setTimeout(flReady, 60000); } })
+    .then(u => { unity = u; if (!done) { note('opening the game'); $('words').textContent = 'TUNING UP'; setTimeout(flReady, 90000); } })
     .catch(e => fail(String(e && e.message || e)));
   document.body.appendChild(code);
 }
