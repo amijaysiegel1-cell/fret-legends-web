@@ -39,7 +39,7 @@
 <script>
 'use strict';
 const $ = id => document.getElementById(id), stage = $('stage'), game = $('game');
-const SIZES = {"Web.data": 106128052, "Web.wasm": 73057040}, VERSION = '7f483bc099';
+const SIZES = {"Web.data": 106168231, "Web.wasm": 73154691}, VERSION = '5ef8975a8d';
 const phone = matchMedia('(pointer: coarse)').matches, asked = new URLSearchParams(location.search);
 
 // ---------------------------------------------------------------- how far it got (a phone that runs out of memory just kills the page)
@@ -73,7 +73,8 @@ window.fetch = (what, how) => {
   if (!(name in SIZES)) return plainFetch(what, how);
   const url = `Build/${name}.bin?v=${VERSION}`;
   // a half-saved copy can come back as an empty answer: get the file afresh then
-  return plainFetch(url, fresh ? { cache: 'reload' } : {}).then(r => r.status === 200 ? r : plainFetch(url, { cache: 'reload' })).then(r => {
+  // and a browser whose own storage is damaged refuses every copy it would save: then without saving it
+  return plainFetch(url, fresh ? { cache: 'reload' } : {}).then(r => r.status === 200 ? r : plainFetch(url, { cache: 'reload' })).catch(() => plainFetch(url, { cache: 'no-store' })).then(r => {
     if (r.status !== 200) throw new Error(`${name}: ${r.status}`);
     return new Response(r.body.pipeThrough(new DecompressionStream('gzip')), { headers: {
       'Content-Type': name.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream', 'Content-Length': SIZES[name] } });
@@ -91,6 +92,9 @@ function real() {   // screen.width and height stay as they are when an iPhone i
   if (!navigator.standalone) return;
   const up = innerHeight >= innerWidth, h = (up ? Math.max : Math.min)(screen.width, screen.height);
   document.documentElement.style.setProperty('--tall', h + 'px'); document.documentElement.classList.add('app');
+  if (scrollY) scrollTo(0, 0);
+  // pushed down as a whole: pull it back up to just under the notch
+  stage.style.marginTop = ''; stage.style.marginTop = Math.round(parseFloat(getComputedStyle(stage).top) - stage.getBoundingClientRect().top) + 'px';
 }
 window.flShape = t => { t = !!t; if (t !== tall) { tall = t; layout(); } };
 function layout() {
@@ -109,26 +113,24 @@ function layout() {
   s.transform = turn === 90 ? `translate(${w}px,0) rotate(90deg)` : turn === 270 ? `translate(0,${h}px) rotate(270deg)` : `translate(${x}px,${y}px)`;
 }
 layout();
-addEventListener('resize', layout); addEventListener('orientationchange', () => setTimeout(layout, 300));
+addEventListener('resize', layout); addEventListener('scroll', layout); addEventListener('orientationchange', () => setTimeout(layout, 300));
 // turned, the game is told the picture's own size, and where on the picture a finger is
 const plainRect = game.getBoundingClientRect.bind(game);
 game.getBoundingClientRect = () => turn ? new DOMRect(0, 0, game.clientWidth, game.clientHeight) : plainRect();
-const getters = p => ['clientX', 'clientY'].map(k => Object.getOwnPropertyDescriptor(p, k).get);
-const move = (o, [gx, gy]) => {
-  const r = plainRect(), px = gx.call(o), py = gy.call(o);
-  const x = turn === 90 ? py - r.top : r.bottom - py, y = turn === 90 ? r.right - px : px - r.left;
-  for (const [k, v] of [['clientX', x], ['clientY', y], ['pageX', x], ['pageY', y]]) Object.defineProperty(o, k, { value: v, configurable: true });
-};
-if (window.Touch) {
-  const g = getters(Touch.prototype);
-  for (const k of ['touchstart', 'touchmove', 'touchend', 'touchcancel']) addEventListener(k, e => {
-    if (turn) for (const t of new Set([...e.touches, ...e.changedTouches, ...e.targetTouches])) move(t, g);
-  }, true);
+// answered by the type itself: an iPhone hands out new touch objects each time they are asked for, so changing one of them gets lost
+for (const type of [window.Touch, window.MouseEvent]) {
+  if (!type) continue;
+  const [gx, gy] = ['clientX', 'clientY'].map(k => Object.getOwnPropertyDescriptor(type.prototype, k).get);
+  const x = function () { if (!turn) return gx.call(this); const r = plainRect(); return turn === 90 ? gy.call(this) - r.top : r.bottom - gy.call(this); };
+  const y = function () { if (!turn) return gy.call(this); const r = plainRect(); return turn === 90 ? r.right - gx.call(this) : gx.call(this) - r.left; };
+  for (const [k, turned] of [['clientX', x], ['clientY', y], ['pageX', x], ['pageY', y]]) {
+    const was = Object.getOwnPropertyDescriptor(type.prototype, k);
+    Object.defineProperty(type.prototype, k, { ...was, get() { return turn ? turned.call(this) : was.get.call(this); } });
+  }
 }
-{
-  const g = getters(MouseEvent.prototype);
-  for (const k of ['mousedown', 'mousemove', 'mouseup']) addEventListener(k, e => { if (turn) move(e, g); }, true);
-}
+// where the last finger was on the screen and on the page, for ?info=1
+let finger = '';
+addEventListener('touchstart', e => { const f = e.changedTouches[0]; finger = `${Math.round(f.screenX)},${Math.round(f.screenY)} is ${Math.round(f.clientX)},${Math.round(f.clientY)}`; }, true);
 
 // ---------------------------------------------------------------- no scrolling, zooming, pulling to refresh, selecting or long-press menu
 for (const k of ['touchmove', 'gesturestart', 'gesturechange', 'dblclick', 'contextmenu', 'selectstart']) document.addEventListener(k, e => e.preventDefault(), { passive: false });
@@ -165,6 +167,11 @@ let work = 0;
   const was = window.requestAnimationFrame.bind(window);
   window.requestAnimationFrame = f => was(t => { const from = performance.now(); f(t); work += performance.now() - from; });
 }
+// where the picture really is: an iPhone's home-screen app has been seen to put it too low
+const place = () => {
+  const r = plainRect(), b = document.body.getBoundingClientRect(), v = window.visualViewport, s = getComputedStyle(stage);
+  return `picture ${Math.round(r.top)} to ${Math.round(r.bottom)}, body ${Math.round(b.top)}+${Math.round(b.height)}, scrolled ${Math.round(scrollY)}, view ${v ? Math.round(v.offsetTop) + '+' + Math.round(v.height) : '-'}, notch ${s.top}, moved ${s.marginTop}${finger ? '\nfinger ' + finger : ''}`;
+};
 let frames = 0, longest = 0, lastFrame = 0, counted = performance.now();
 function frame(t) {
   requestAnimationFrame(frame);
@@ -174,6 +181,7 @@ function frame(t) {
   if ($('info').style.display === 'block') {
     const s = window.flSound ? flSound() : null, points = game.width / (game.clientWidth || 1);
     $('info').textContent = `${Math.round(frames * 1000 / (t - counted))} fps, longest ${Math.round(longest)} ms, work ${(work / frames).toFixed(1)} ms\n${megabytes()} MB, ${game.width}x${game.height} (${points.toFixed(1)}x), page ${innerWidth}x${innerHeight} of ${screen.width}x${screen.height}\n` +
+      `${place()}\n` +
       `${s ? `sound parts ${s.on}, apart ${s.spread} ms, lined up ${s.starts}, speed changes ${s.rates}\n` : ''}${(navigator.userAgent.match(/OS [\d_]+|Android [\d.]+|Windows/) || [''])[0]}${done ? '' : '\n' + step}`;
   }
   frames = 0; longest = 0; work = 0; counted = t;
